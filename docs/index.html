@@ -87,6 +87,7 @@
 			}
 
 			.drawing {
+				background: white;
 				border: 1px dashed #767676;
 			}
 
@@ -270,8 +271,8 @@ star 160 10</code></pre>
 			<p>
 				<code>star</code> draws a five-pointed star and, at each point, calls itself to draw one 30%
 				of the size. The lines are 160, 48, and 14.4 pixels long. The next ones would be shorter
-				than 10, so <code>if</code> runs <code>stop</code>, which ends that call. Without this line
-				the program would never finish, and the popup would freeze.
+				than 10, so <code>if</code> runs <code>stop</code>, which ends that call. Always include a
+				line like this. Without it, <code>star</code> would never stop calling itself.
 			</p>
 			<p><code>ht</code> hides the turtle, and <code>st</code> shows it again.</p>
 

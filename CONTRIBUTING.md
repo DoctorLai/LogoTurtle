@@ -45,7 +45,7 @@ npm install
 | `npm run bundle`       | Build the npm library bundle (`dist/dist.min.js`) via webpack |
 | `npm run build`        | Package the extension into `dist/logoturtle-v<version>.zip`   |
 | `npm run build:site`   | Build the tutorial site into `dist/site/`                     |
-| `npm run ci`           | `check` + `build` — mirrors the CI pipeline                   |
+| `npm run ci`           | `check` + all builds — mirrors the CI pipeline                |
 
 ## Loading the extension locally
 

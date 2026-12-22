@@ -133,7 +133,12 @@ helpers such as `parseInt`, `parseFloat`, `abs`, `sqrt`, `sin`, `cos`, `floor`,
 ## Use as a module
 
 The package entry (`index.js`) exports the interpreter so it can be used outside
-the extension:
+the extension. Install it from GitHub, because the release on npm is older and
+does not have these exports:
+
+```bash
+npm install DoctorLai/LogoTurtle
+```
 
 ```js
 const { LogoParser, LogoCanvas, safeEval } = require("logoturtle");
