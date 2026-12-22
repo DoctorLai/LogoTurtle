@@ -41,6 +41,7 @@
     "dev": "webpack --mode development",
     "bundle": "webpack --mode production",
     "build": "node scripts/build-zip.js",
+    "build:site": "node scripts/build-site.js",
     "zip": "node scripts/build-zip.js",
     "ci": "npm run check && npm run build",
     "watch": "webpack --watch"

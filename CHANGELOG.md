@@ -3,6 +3,25 @@
 All notable changes to this project are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- A [tutorial](https://doctorlai.github.io/LogoTurtle/) with a sitemap, deployed
+  to GitHub Pages by CI. It loads Google Analytics and Google AdSense;
+  `docs/site.json` turns AdSense on or off and sets its client ID. The extension
+  still has no analytics or ads.
+- `PRIVACY.md` now covers the tutorial's cookies and how to opt out.
+- README and tutorial links to the PHPLogoInterpreter project.
+
+### Fixed
+
+- Replaced the broken DeepWiki badge in the README with a text link.
+- README and issue-template links now point to the `main` branch, not `master`.
+- The README lists `CLEAR` with the variable commands. It deletes variables and
+  procedures and does not clear the screen.
+- `.nvmrc` now selects Node.js 22. Node.js 18 is too old for the project's tools.
+
 ## [1.1.0]
 
 This release tightens project maintenance and release hygiene.
