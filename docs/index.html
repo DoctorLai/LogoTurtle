@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>LogoTurtle tutorial: draw with LOGO turtle graphics</title>
+		<meta
+			name="description"
+			content="Learn LOGO turtle graphics with the free LogoTurtle Chrome extension. Draw a square, a flower, a spiral and a fractal star, one short program at a time."
+		/>
+		<meta
+			name="keywords"
+			content="LOGO tutorial, LOGO programming language, turtle graphics, LOGO interpreter, Chrome extension, learn programming, procedures, recursion, fractal star"
+		/>
+		<link rel="canonical" href="https://doctorlai.github.io/LogoTurtle/" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="LogoTurtle tutorial: draw with LOGO turtle graphics" />
+		<meta
+			property="og:description"
+			content="Learn LOGO turtle graphics with the free LogoTurtle Chrome extension. Draw a square, a flower, a spiral and a fractal star, one short program at a time."
+		/>
+		<meta property="og:url" content="https://doctorlai.github.io/LogoTurtle/" />
+		<meta property="og:image" content="https://doctorlai.github.io/LogoTurtle/images/colours.png" />
+		<meta name="twitter:card" content="summary" />
+		<script async src="https://doctorlai.github.io/ga.js"></script>
+		<!-- ADSENSE -->
+		<style>
+			:root {
+				color-scheme: light dark;
+				--surface: #f6f8fa;
+				--link: #0645ad;
+			}
+
+			@media (prefers-color-scheme: dark) {
+				:root {
+					--surface: #252932;
+					--link: #ffde59;
+				}
+			}
+
+			body {
+				font:
+					1rem / 1.65 system-ui,
+					sans-serif;
+				margin: 2rem auto;
+				max-width: 48rem;
+				padding: 0 1rem;
+			}
+
+			h1,
+			h2 {
+				line-height: 1.2;
+			}
+
+			h2 {
+				margin-top: 2.5rem;
+			}
+
+			a,
+			a:visited {
+				color: var(--link);
+			}
+
+			pre {
+				background: var(--surface);
+				border-radius: 0.35rem;
+				font-size: 0.875rem;
+				overflow-x: auto;
+				padding: 0.75rem 1rem;
+			}
+
+			img {
+				box-sizing: border-box;
+				display: block;
+				height: auto;
+				margin: 1rem 0;
+				max-width: 100%;
+			}
+
+			.example {
+				display: grid;
+				gap: 1rem;
+			}
+
+			.example > * {
+				margin: 0;
+			}
+
+			.drawing {
+				background: white;
+				border: 1px dashed #767676;
+			}
+
+			@media (min-width: 44rem) {
+				.example {
+					grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+				}
+			}
+
+			footer {
+				border-top: 1px solid;
+				margin-top: 2.5rem;
+				padding-top: 1rem;
+			}
+		</style>
+	</head>
+	<body>
+		<header>
+			<h1>LogoTurtle tutorial</h1>
+			<p>
+				LogoTurtle is a free Chrome extension for drawing with LOGO, a programming language in which
+				you steer a turtle around the screen. The turtle draws a line wherever it goes. In this
+				tutorial you draw a square, turn it into a flower, and finish with a fractal star.
+			</p>
+			<p>
+				<a
+					href="https://chromewebstore.google.com/detail/logo-turtle-graphics/dcoeaobaokbccdcnadncifmconllpihp"
+					>Install LogoTurtle</a
+				>
+				·
+				<a href="https://github.com/DoctorLai/LogoTurtle">Source code</a>
+				·
+				<a href="https://github.com/DoctorLai/LogoTurtle#supported-commands">Command reference</a>
+			</p>
+		</header>
+		<main>
+			<h2>1. Move the turtle</h2>
+			<p>
+				Install LogoTurtle, then open it from Chrome's Extensions menu (the puzzle icon). The turtle
+				starts in the middle of the canvas, facing up. Type this program in the box on the right and
+				press Ctrl+Enter:
+			</p>
+			<pre><code>fd 100 rt 90 fd 50</code></pre>
+			<img
+				src="images/popup.png"
+				width="800"
+				height="584"
+				alt="The LogoTurtle popup. The program is in the box on the right. On the canvas, the turtle has drawn a line up and a shorter line to the right."
+			/>
+			<p>
+				<code>fd 100</code> moves the turtle forward 100 pixels, drawing as it goes.
+				<code>rt 90</code> turns it 90 degrees to the right without moving it. The opposites are
+				<code>bk</code> (backward) and <code>lt</code> (left). If you mistype a command, an error
+				appears at the bottom of the popup.
+			</p>
+			<p>
+				The next program continues from where the turtle stopped. To start afresh, the programs
+				below begin with <code>cs</code>, which clears the canvas and returns the turtle to the
+				middle.
+			</p>
+
+			<h2>2. Repeat commands</h2>
+			<div class="example">
+				<pre><code>cs
+repeat 4 [fd 200 rt 90]</code></pre>
+				<img
+					class="drawing"
+					src="images/square.png"
+					width="500"
+					height="480"
+					alt="A square"
+					loading="lazy"
+				/>
+			</div>
+			<p>
+				<code>repeat 4</code> runs the commands in square brackets four times: four sides and four
+				right turns. Change the second line to <code>repeat 3 [fd 200 rt 120]</code> to draw a
+				triangle.
+			</p>
+
+			<h2>3. Write a procedure</h2>
+			<div class="example">
+				<pre><code>cs
+to box :size
+  repeat 4 [fd :size rt 90]
+end
+repeat 12 [box 120 rt 30]</code></pre>
+				<img
+					class="drawing"
+					src="images/flower.png"
+					width="500"
+					height="480"
+					alt="A flower made of twelve squares that share one corner"
+					loading="lazy"
+				/>
+			</div>
+			<p>
+				A procedure is a command that you define yourself. The lines between <code>to box</code> and
+				<code>end</code> run each time you write <code>box</code>. <code>:size</code> is an input,
+				so <code>box 120</code> draws a square with 120-pixel sides. The turtle draws 12 of them,
+				turning 30 degrees after each one, which brings it full circle.
+			</p>
+			<p>
+				Do not call the procedure <code>square</code>. That name belongs to a built-in command that
+				draws a filled square, and LogoTurtle would ignore yours. To use a procedure in every
+				program, save it under Setting → Global Procedures.
+			</p>
+
+			<h2>4. Use a variable</h2>
+			<div class="example">
+				<pre><code>cs
+repeat 90 [fd :repcount*3 rt 91]</code></pre>
+				<img
+					class="drawing"
+					src="images/spiral.png"
+					width="500"
+					height="480"
+					alt="A square spiral that twists as it grows"
+					loading="lazy"
+				/>
+			</div>
+			<p>
+				Names that start with a colon are variables. <code>:repcount</code> is the number of the
+				current repeat, so each line is 3 pixels longer than the last. Turning 91 degrees instead of
+				90 twists the spiral.
+			</p>
+			<p>
+				Write expressions without spaces: <code>:repcount*3</code> works, but
+				<code>:repcount * 3</code> is an error. To create your own variable, use <code>make</code>.
+				For example, <code>make "n 10</code> sets <code>:n</code> to 10.
+			</p>
+
+			<h2>5. Add colour</h2>
+			<div class="example">
+				<pre><code>cs width 3
+repeat 60 [
+  setpc :repcount%4+1
+  fd :repcount*5 rt 90
+]</code></pre>
+				<img
+					class="drawing"
+					src="images/colours.png"
+					width="500"
+					height="480"
+					alt="A square spiral with green, cyan, red and blue sides"
+					loading="lazy"
+				/>
+			</div>
+			<p>
+				<code>width 3</code> draws lines 3 pixels wide. <code>setpc</code> picks one of 16 pen
+				colours, numbered 0 to 15. <code>%</code> gives the remainder of a division, so
+				<code>:repcount%4+1</code> cycles through colours 1 to 4. You can also name a colour, as in
+				<code>color orange</code>.
+			</p>
+			<p>
+				The pen keeps its colour and width until you change them or close the popup.
+				<code>width 1 color black</code> restores the original pen.
+			</p>
+
+			<h2>6. Call a procedure from itself</h2>
+			<div class="example">
+				<pre><code>cs ht
+to star :size :small
+  if :size&lt;:small [stop]
+  repeat 5 [
+    fd :size
+    star :size*0.3 :small
+    rt 144
+  ]
+end
+star 160 10</code></pre>
+				<img
+					class="drawing"
+					src="images/star.png"
+					width="500"
+					height="480"
+					alt="A five-pointed star with a smaller star at each point, and smaller stars at their points"
+					loading="lazy"
+				/>
+			</div>
+			<p>
+				<code>star</code> draws a five-pointed star and, at each point, calls itself to draw one 30%
+				of the size. The lines are 160, 48, and 14.4 pixels long. The next ones would be shorter
+				than 10, so <code>if</code> runs <code>stop</code>, which ends that call. Always include a
+				line like this. Without it, <code>star</code> would never stop calling itself.
+			</p>
+			<p><code>ht</code> hides the turtle, and <code>st</code> shows it again.</p>
+
+			<h2>Save your drawing</h2>
+			<p>
+				Click [↓] below the box to open the drawing as a PNG in a new tab. LogoTurtle saves your
+				program each time you run it, so it is there when you next open the popup.
+			</p>
+
+			<h2>Where next</h2>
+			<ul>
+				<li>
+					The Help tab has more examples, and the
+					<a href="https://github.com/DoctorLai/LogoTurtle#supported-commands">command reference</a>
+					lists every command.
+				</li>
+				<li>
+					<a href="https://doctorlai.github.io/PHPLogoInterpreter/">PHP Logo Interpreter</a> is a
+					related project that draws Logo programs as PNG images with PHP. You can also
+					<a href="https://steakovercooked.com/Software.Logo">try it online</a>.
+				</li>
+			</ul>
+		</main>
+		<footer>
+			<p>
+				This page uses Google Analytics and may show Google AdSense ads. Both use cookies. The
+				extension has neither.
+				<a href="https://github.com/DoctorLai/LogoTurtle/blob/main/PRIVACY.md#tutorial-site"
+					>Privacy policy</a
+				>
+				·
+				<a href="https://adssettings.google.com/">Opt out of personalised ads</a>
+			</p>
+			<p>
+				<a href="https://github.com/DoctorLai/LogoTurtle/blob/main/SUPPORT.md">Get help</a>
+			</p>
+		</footer>
+	</body>
+</html>

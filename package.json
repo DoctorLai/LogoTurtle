@@ -41,8 +41,9 @@
     "dev": "webpack --mode development",
     "bundle": "webpack --mode production",
     "build": "node scripts/build-zip.js",
+    "build:site": "node scripts/build-site.js",
     "zip": "node scripts/build-zip.js",
-    "ci": "npm run check && npm run build",
+    "ci": "npm run check && npm run bundle && npm run build && npm run build:site",
     "watch": "webpack --watch"
   },
   "jshintConfig": {

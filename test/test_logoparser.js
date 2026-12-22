@@ -32,6 +32,11 @@ describe("LogoParser - expression evaluation (eval replacement)", function () {
 		expect(callsNamed(logo, "fd")[0].args[0]).to.equal(15);
 	});
 
+	it("tells apart variables whose names start the same way", function () {
+		const { logo } = runProgram('make "x 1 make "x1 2 make "x_1 4 fd :x+:x1+:x_1');
+		expect(callsNamed(logo, "fd")[0].args[0]).to.equal(7);
+	});
+
 	it("supports parseInt and random-free math", function () {
 		const { logo } = runProgram("fd parseInt(7.9) rt 360/4");
 		expect(callsNamed(logo, "fd")[0].args[0]).to.equal(7);

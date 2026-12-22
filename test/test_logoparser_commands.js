@@ -4,7 +4,13 @@
 // variables, loops, control flow, output and a few error paths.
 
 const { expect } = require("chai");
-const { runProgram, callsNamed } = require("./helpers/logo_harness");
+const {
+	LogoParser,
+	createMockConsole,
+	mockStatus,
+	runProgram,
+	callsNamed,
+} = require("./helpers/logo_harness");
 
 describe("LogoParser - pen and turtle state", function () {
 	it("handles pen up / pen down", function () {
@@ -138,6 +144,30 @@ describe("LogoParser - control flow", function () {
 	it("guards against runaway recursion (stack overflow)", function () {
 		const { parser } = runProgram("to loop loop end loop");
 		expect(parser.getErr()).to.contain("Stack Overflow");
+	});
+
+	it("ends the program when a procedure that calls itself twice overflows", function () {
+		let moves = 0;
+		const logo = {
+			getX: () => 0,
+			getY: () => 0,
+			getAngle: () => 0,
+			fd: () => {
+				// without this limit, a regression would hang the test run
+				if (++moves > 2000) throw new Error("still running after the stack overflow");
+			},
+		};
+		const parser = new LogoParser(logo, createMockConsole(), mockStatus);
+		const src = "to tree fd 1 tree tree end tree";
+		parser.run(src, 0, src.length);
+		expect(parser.getErr()).to.contain("Stack Overflow");
+	});
+
+	it("skips comments that follow each other", function () {
+		const src = "; one\n# two\n\n// three\n; four\n/* five */ ; six\nfd 10";
+		const { logo, parser } = runProgram(src);
+		expect(parser.getErr()).to.equal("");
+		expect(callsNamed(logo, "fd")).to.have.lengthOf(1);
 	});
 });
 

@@ -103,7 +103,7 @@ const isValidVarName = (x) => {
 
 // parse var name
 const parseVarName = (s) => {
-	let pat = /(:[a-zA-Z]+[a-zA-Z0-9]*)/g;
+	let pat = /(:[a-zA-Z_]+[a-zA-Z0-9_]*)/g;
 	let arr = [];
 	let matches;
 	while ((matches = pat.exec(s))) {

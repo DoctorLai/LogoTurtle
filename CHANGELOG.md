@@ -3,6 +3,34 @@
 All notable changes to this project are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- A [tutorial](https://doctorlai.github.io/LogoTurtle/) with a sitemap, deployed
+  to GitHub Pages by CI. It loads Google Analytics and Google AdSense;
+  `docs/site.json` turns AdSense on or off and sets its client ID. The extension
+  still has no analytics or ads.
+- `PRIVACY.md` now covers the tutorial's cookies and how to opt out.
+- README and tutorial links to the PHPLogoInterpreter project.
+
+### Fixed
+
+- Two comment lines in a row no longer stop a program with an "Unknown Command"
+  error.
+- Expressions can use variables whose names start the same way. With `:x` at 1
+  and `:x1` at 2, `:x+:x1` gave 12. Variable names with underscores, such as
+  `:my_len`, also work.
+- A procedure that calls itself more than once without a `STOP` now ends with a
+  "Stack Overflow" error. It used to freeze the popup.
+- The README's module example now says to install from GitHub. The release on npm
+  does not export `safeEval`.
+- Replaced the broken DeepWiki badge in the README with a text link.
+- README and issue-template links now point to the `main` branch, not `master`.
+- The README lists `CLEAR` with the variable commands. It deletes variables and
+  procedures and does not clear the screen.
+- `.nvmrc` now selects Node.js 22. Node.js 18 is too old for the project's tools.
+
 ## [1.1.0]
 
 This release tightens project maintenance and release hygiene.

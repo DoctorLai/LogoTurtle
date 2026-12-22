@@ -189,7 +189,8 @@ class LogoParser {
 			let var_name = var_arr[i].substring(1);
 			let local = this.getVar(var_name);
 			if (local !== undefined) {
-				s = s.replaceAll(":" + var_name, local);
+				// match the whole name: :x must not match the start of :x1
+				s = s.replace(new RegExp(":" + var_name + "(?![a-zA-Z0-9_])", "g"), local);
 			}
 		}
 		try {
@@ -215,7 +216,7 @@ class LogoParser {
 			while (i < U && s[i] != "\n") {
 				i++;
 			}
-			i++;
+			return this.skipTo(s, i + 1, U);
 		}
 		// skip // comments
 		if (i + 1 < U) {
@@ -224,7 +225,7 @@ class LogoParser {
 				while (i < U && s[i] != "\n") {
 					i++;
 				}
-				i++;
+				return this.skipTo(s, i + 1, U);
 			}
 		}
 		// skip /* */ comments
@@ -234,7 +235,7 @@ class LogoParser {
 				while (i < U && (s[i] != "*" || s[i + 1] != "/")) {
 					i++;
 				}
-				i += 2;
+				return this.skipTo(s, i + 2, U);
 			}
 		}
 		return i;
@@ -1134,6 +1135,10 @@ class LogoParser {
 						// restore
 						for (let fi = 0; fi < f_len; ++fi) {
 							this.vars[f_params[fi]] = local_vars[f_params[fi]];
+						}
+						// end the program: the callers could go on making calls almost forever
+						if (this.error.includes(LOGO_ERR_STACK_OVERFLOW)) {
+							return false;
 						}
 						if (i >= U) {
 							break;

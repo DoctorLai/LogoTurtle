@@ -26,7 +26,8 @@ npm install
 | `js/translate.js`  | UI translation + language dropdown                         |
 | `lang/`            | UI translations (one file per language, see below)         |
 | `test/`            | Mocha + Chai unit/integration tests                        |
-| `scripts/`         | Build tooling (Web Store zip packaging)                    |
+| `scripts/`         | Build tooling (Web Store zip, tutorial site, badge)        |
+| `docs/`            | Tutorial site, deployed to GitHub Pages by CI              |
 
 ## NPM scripts
 
@@ -43,7 +44,8 @@ npm install
 | `npm run check`        | Lint + formatting check + coverage + generated badge check    |
 | `npm run bundle`       | Build the npm library bundle (`dist/dist.min.js`) via webpack |
 | `npm run build`        | Package the extension into `dist/logoturtle-v<version>.zip`   |
-| `npm run ci`           | `check` + `build` — mirrors the CI pipeline                   |
+| `npm run build:site`   | Build the tutorial site into `dist/site/`                     |
+| `npm run ci`           | `check` + all builds — mirrors the CI pipeline                |
 
 ## Loading the extension locally
 
@@ -69,6 +71,16 @@ Translations live in `lang/`. Each language is a single self-registering file:
    control where it appears in the dropdown.
 
 All languages must expose the same set of keys as `lang/en-us.js`.
+
+## Editing the tutorial
+
+The [tutorial](https://doctorlai.github.io/LogoTurtle/) is `docs/index.html`. CI
+deploys it on each push to `main`. Its drawings in `docs/images/` are PNGs of the
+extension's canvas, so replace the matching image when you change an example.
+
+To turn Google AdSense on or off, or to change its client ID, edit `adsense` in
+`docs/site.json`. Keep analytics and ads out of the extension:
+[PRIVACY.md](PRIVACY.md) promises that it has none.
 
 ## Submitting changes
 

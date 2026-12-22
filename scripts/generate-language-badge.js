@@ -20,6 +20,7 @@ const IGNORE_DIRS = new Set([
 	"bs",
 	"coverage",
 	"dist",
+	"docs",
 	"node_modules",
 ]);
 const IGNORE_FILES = new Set(["js/jquery-3.3.1.min.js", "js/jquery-ui.js", "css/jquery-ui.css"]);
