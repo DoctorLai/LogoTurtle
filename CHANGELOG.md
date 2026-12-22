@@ -3,7 +3,9 @@
 All notable changes to this project are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.2.0]
+
+This release fixes interpreter bugs and adds an online tutorial.
 
 ### Added
 
