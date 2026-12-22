@@ -22,6 +22,23 @@ describe("repository metadata", function () {
 		expect(manifest.version).to.equal(pkg.version);
 	});
 
+	it("ships manifest icons as plain PNGs of the declared size", function () {
+		const { icons, action } = readJson("manifest.json");
+		for (const [size, file] of [...Object.entries(icons), ...Object.entries(action.default_icon)]) {
+			const png = fs.readFileSync(path.join(root, file));
+			expect([png.readUInt32BE(16), png.readUInt32BE(20)], file).to.deep.equal([+size, +size]);
+			// the Web Store refused icons that carried a malformed metadata block
+			const blocks = [];
+			for (let i = 8; i < png.length; i += 12 + png.readUInt32BE(i)) {
+				blocks.push(png.toString("latin1", i + 4, i + 8));
+			}
+			expect(
+				blocks.filter((name) => name !== "IDAT"),
+				file
+			).to.deep.equal(["IHDR", "IEND"]);
+		}
+	});
+
 	it("declares a supported Node.js engine", function () {
 		const pkg = readJson("package.json");
 		expect(pkg.engines).to.have.property("node", ">=20");

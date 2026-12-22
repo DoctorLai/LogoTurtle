@@ -3,7 +3,9 @@
 All notable changes to this project are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.2.0]
+
+This release fixes interpreter bugs and adds an online tutorial.
 
 ### Added
 
@@ -23,6 +25,9 @@ All notable changes to this project are documented here. This project adheres to
   `:my_len`, also work.
 - A procedure that calls itself more than once without a `STOP` now ends with a
   "Stack Overflow" error. It used to freeze the popup.
+- Regenerated the extension icons. The Chrome Web Store refused the old files,
+  which had a malformed PNG block. The 16 and 48 pixel icons were also the wrong
+  size (21 and 62 pixels).
 - The README's module example now says to install from GitHub. The release on npm
   does not export `safeEval`.
 - Replaced the broken DeepWiki badge in the README with a text link.
