@@ -25,6 +25,7 @@ class LogoParser {
 
 	// scan the source code and record all the labels with their indice
 	scanForLabels(s, i, U) {
+		this.labels = {};
 		let prev = "";
 		while (i < U) {
 			// jump Comments and white spaces
@@ -40,22 +41,14 @@ class LogoParser {
 				continue;
 			}
 			let lword = word.toLowerCase();
-			let y = getNextWord(s, i, U);
-			if (lword[0] === "@" && prev !== "goto") {
-				// label
-				if (lword.length == 1) {
-					this.pushErr(word, LOGO_ERR_INVALID_LABEL);
-					return false;
-				}
+			if (lword[0] === "@" && lword.length > 1 && prev !== "goto") {
 				// save the (label, index) into the hash table
 				const label = lword.substring(1);
 				this.labels[label] = i;
 				continue;
 			}
-			i = y.next;
-			prev = word.toLowerCase();
+			prev = lword;
 		}
-		console.log("labels: ", this.labels);
 	}
 
 	// update status
@@ -65,7 +58,7 @@ class LogoParser {
 		msg += "∠: " + (this.logo.getAngle() % 360).toFixed(3) + ", ";
 		msg += this.logo.isPendown() ? "Pendown" : "Penup";
 		msg += " " + this.getLastErr(text);
-		this.status.html(msg);
+		this.status.text(msg);
 	}
 
 	// add a short function
@@ -243,9 +236,27 @@ class LogoParser {
 
 	// parse a LOGO program source code
 	// source - s
-	// left index - i
+	// left index - start
 	// right index (not contain) - U
-	run(s, i, U, depth = 0) {
+	run(s, start, U, depth = 0) {
+		let i = start;
+		// GOTO ends the blocks around it, up to the one that has the label
+		for (let jumps = 0; jumps <= MAX_JUMPS; ++jumps) {
+			this.jump = -1;
+			const ok = this.runFrom(s, i, U, depth);
+			i = this.jump;
+			if (i < start || i > U) {
+				return ok;
+			}
+		}
+		// an endless loop would freeze the page
+		this.jump = -1;
+		this.pushErr("goto", LOGO_ERR_STACK_OVERFLOW, MAX_JUMPS);
+		return false;
+	}
+
+	// run from index i to the end of the block, or to a GOTO
+	runFrom(s, i, U, depth) {
 		let find_left, find_right, repeat_left, find_else;
 		let nested, expr, second_word, second_word_word, find_next_body, ifelse;
 		let the_var_name;
@@ -348,8 +359,8 @@ class LogoParser {
 						return false;
 					}
 					// goto that index
-					i = this.labels[label_1];
-					break;
+					this.jump = this.labels[label_1];
+					return false;
 				case "stop":
 					return false;
 				case "rect":
@@ -840,7 +851,7 @@ class LogoParser {
 								this.vars[for_var] = for_loop;
 							}
 							// if body
-							if (!this.run(for_code2, 0, for_code2.length, depth + 1)) {
+							if (!this.run(s, for_body.left + 1, for_body.right, depth + 1)) {
 								return false;
 							}
 						}
@@ -929,7 +940,7 @@ class LogoParser {
 							break;
 						}
 						if (next_word.word == "" || next_word.next >= U) {
-							this.pushErr(word, LOGO_ERR_MISSING_END, next_word);
+							this.pushErr(word, LOGO_ERR_MISSING_END, funs_name);
 							return false;
 						}
 					}
@@ -1137,7 +1148,11 @@ class LogoParser {
 								break;
 							}
 						}
+						// a procedure has its own labels
+						const labels = this.labels;
+						this.scanForLabels(f_body, 0, f_body.length);
 						this.run(f_body, 0, f_body.length, depth + 1);
+						this.labels = labels;
 						// restore
 						for (let fi = 0; fi < f_len; ++fi) {
 							this.vars[f_params[fi]] = local_vars[f_params[fi]];

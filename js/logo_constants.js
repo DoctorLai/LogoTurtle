@@ -1,6 +1,7 @@
 "use strict";
 
 const MAX_DEPTH = 1024;
+const MAX_JUMPS = 50000;
 const LOGO_ERR_STACK_OVERFLOW = "Stack Overflow";
 const LOGO_ERR_MISSING_NUMBERS = "Missing Numbers";
 const LOGO_ERR_UNKNOWN_COMMAND = "Unknown Command";
@@ -21,6 +22,7 @@ const LOGO_ERR_INVALID_LABEL = "Invalid Label";
 if (typeof module !== "undefined" && typeof module.exports !== "undefined") {
 	module.exports = {
 		MAX_DEPTH,
+		MAX_JUMPS,
 		LOGO_ERR_STACK_OVERFLOW,
 		LOGO_ERR_MISSING_NUMBERS,
 		LOGO_ERR_UNKNOWN_COMMAND,

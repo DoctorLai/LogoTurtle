@@ -151,6 +151,51 @@ describe("LogoParser - control flow", function () {
 		expect(callsNamed(logo, "fd").map((c) => c.args[0])).to.deep.equal([2]);
 	});
 
+	for (const [where, src, distances] of [
+		["after a command without a number", "goto @x fd 1 ht @x fd 2", [2]],
+		["after an IF", "if 1 [goto @x] fd 1 @x fd 2", [2]],
+		["after a WHILE", 'make "i 0 while :i<5 [fd 1 inc :i if :i==2 [goto @x]] @x fd 2', [1, 1, 2]],
+		[
+			"before a REPEAT",
+			'make "i 0 @x fd 1 repeat 2 [inc :i fd 2 if :i<2 [goto @x]]',
+			[1, 2, 1, 2, 2],
+		],
+		["in a FOR", "for [i 1 2] [fd :i goto @x fd 8 @x fd 9]", [1, 9, 2, 9]],
+		["in a procedure", "to f fd 1 goto @x fd 2 @x fd 3 end f fd 4 @x", [1, 3, 4]],
+	]) {
+		it(`jumps to a GOTO label ${where}`, function () {
+			const { logo, parser } = runProgram(src);
+			expect(parser.getErr()).to.equal("");
+			expect(callsNamed(logo, "fd").map((c) => c.args[0])).to.deep.equal(distances);
+		});
+	}
+
+	it("runs a long GOTO loop, but stops one that seems endless", function () {
+		const { logo, parser } = runProgram('make "i 0 @x fd 1 inc :i if :i<2000 [goto @x]');
+		expect(parser.getErr()).to.equal("");
+		expect(callsNamed(logo, "fd")).to.have.lengthOf(2000);
+		const endless = runProgram('make "i 0 @x inc :i if :i<60000 [goto @x]');
+		expect(endless.parser.getErr()).to.contain("Stack Overflow");
+	});
+
+	it("accepts an @ in a text", function () {
+		const { parser } = runProgram("text [tea @ home] text [@ home]");
+		expect(parser.getErr()).to.equal("");
+	});
+
+	it("forgets the GOTO labels of the previous program", function () {
+		const { parser } = runProgram("@x fd 1");
+		const src = "goto @x fd 2";
+		parser.scanForLabels(src, 0, src.length);
+		parser.run(src, 0, src.length);
+		expect(parser.getErr()).to.equal("Error: goto Invalid Label\n");
+	});
+
+	it("names the procedure that has no END", function () {
+		const { parser } = runProgram("to box repeat 4 [fd 100 rt 90]");
+		expect(parser.getErr()).to.equal("Error: to Missing End: box\n");
+	});
+
 	it("STOP halts execution", function () {
 		const { logo } = runProgram("fd 10 stop fd 20");
 		expect(callsNamed(logo, "fd")).to.have.lengthOf(1);
