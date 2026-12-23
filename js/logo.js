@@ -134,6 +134,11 @@ document.addEventListener(
 		chrome.tabs.getCurrent((tab) => {
 			if (tab) {
 				$("a#open_tab").hide();
+				// fill the window: the canvas follows the space that the styles give it
+				$("body").addClass("in-tab");
+				new ResizeObserver(([{ contentRect }]) => {
+					logo.resize(contentRect.width, contentRect.height);
+				}).observe(canvas);
 			}
 		});
 		// load settings

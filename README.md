@@ -76,7 +76,7 @@ tested) via
 Open the popup, type your program into the console box and press **Ctrl + Enter**
 to run it. Expressions must not contain spaces (e.g. write `:n+5`, not `:n + 5`).
 Tick **Word wrap** to wrap long lines, or click **Open in new tab** to use the
-extension in a full browser tab.
+extension in a browser tab, where the canvas fills the window.
 
 ### Examples
 

@@ -16,7 +16,12 @@ function openPopup({ stored = {}, inTab = false, saveError } = {}) {
 	const log = [];
 	Object.assign(window, {
 		alert: (message) => log.push(["alert", message]),
-		LogoCanvas: function () {},
+		LogoCanvas: function () {
+			this.resize = (...size) => log.push(["resize", ...size]);
+		},
+		ResizeObserver: function (report) {
+			this.observe = () => report([{ contentRect: { width: 1000, height: 700 } }]);
+		},
 		LogoParser: function () {
 			this.updateStatus = () => {};
 		},
@@ -110,6 +115,15 @@ describe("popup", function () {
 		const tab = await openPopup({ inTab: true });
 		expect(popup.$("#open_tab").css("display")).to.not.equal("none");
 		expect(tab.$("#open_tab").css("display")).to.equal("none");
+	});
+
+	it("fills the window in a tab, but not in the popup", async function () {
+		const popup = await openPopup();
+		const tab = await openPopup({ inTab: true });
+		expect(popup.$("body").hasClass("in-tab")).to.equal(false);
+		expect(popup.log).to.deep.equal([]);
+		expect(tab.$("body").hasClass("in-tab")).to.equal(true);
+		expect(tab.log).to.deep.equal([["resize", 1000, 700]]);
 	});
 
 	it("translates the new controls", async function () {

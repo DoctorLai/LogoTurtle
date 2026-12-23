@@ -47,3 +47,54 @@ body {
 #status {
 	width: 99%;
 }
+/* in a browser tab, not in the popup: fill the window */
+.in-tab {
+	display: flex;
+	flex-direction: column;
+	height: 100vh;
+	overflow: hidden;
+}
+.in-tab .ext-window {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	min-height: 0;
+	width: auto;
+}
+.in-tab .ui-tabs-panel {
+	flex: 1;
+	min-height: 0;
+	overflow: auto;
+}
+.in-tab #tabs-canvas {
+	display: flex;
+	gap: 12px;
+}
+.in-tab #logo {
+	flex: 1;
+	min-width: 0;
+	/* do not stretch the drawing by a fraction of a pixel */
+	object-fit: none;
+	object-position: 0 0;
+}
+.in-tab #tabs-canvas > span {
+	display: flex;
+	flex: 0 0 25%;
+	flex-direction: column;
+	min-width: 240px;
+}
+.in-tab #tabs-canvas > span > span {
+	align-self: flex-end;
+}
+.in-tab #console {
+	flex: 1;
+	min-height: 0;
+	width: 100% !important;
+}
+.in-tab #tabs-setting {
+	display: flex;
+	flex-direction: column;
+}
+.in-tab #procedures {
+	flex: 1;
+}
