@@ -9,17 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Code style: Prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg)](https://github.com/prettier/prettier)
-[![JavaScript](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FDoctorLai%2FLogoTurtle%2Fmain%2Fbadges%2Fjavascript.json)](badges/javascript.json)
-[![Top language](https://img.shields.io/github/languages/top/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle)
-[![Repo size](https://img.shields.io/github/repo-size/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle)
 [![Privacy](https://img.shields.io/badge/privacy-policy-blue.svg)](PRIVACY.md)
-[![Last Commit](https://img.shields.io/github/last-commit/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle/commits)
-[![Commit activity](https://img.shields.io/github/commit-activity/m/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle/pulse)
-[![Open PRs](https://img.shields.io/github/issues-pr/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle/pulls)
-[![Open issues](https://img.shields.io/github/issues/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle/issues)
-[![Stars](https://img.shields.io/github/stars/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle/stargazers)
-[![Watchers](https://img.shields.io/github/watchers/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle/watchers)
-[![Forks](https://img.shields.io/github/forks/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle/network/members)
 
 **LogoTurtle** is the first open-source **LOGO programming language interpreter
 (turtle graphics)** packaged as a Chrome extension. Type a few commands, press
@@ -28,6 +18,22 @@
 
 [Tutorial](https://doctorlai.github.io/LogoTurtle/) ·
 [Ask DeepWiki](https://deepwiki.com/DoctorLai/LogoTurtle)
+
+<details>
+<summary>Repository activity and languages</summary>
+
+[![JavaScript](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FDoctorLai%2FLogoTurtle%2Fmain%2Fbadges%2Fjavascript.json)](badges/javascript.json)
+[![Top language](https://img.shields.io/github/languages/top/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle)
+[![Repo size](https://img.shields.io/github/repo-size/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle)
+[![Last Commit](https://img.shields.io/github/last-commit/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle/commits)
+[![Commit activity](https://img.shields.io/github/commit-activity/m/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle/pulse)
+[![Open PRs](https://img.shields.io/github/issues-pr/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle/pulls)
+[![Open issues](https://img.shields.io/github/issues/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle/issues)
+[![Stars](https://img.shields.io/github/stars/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle/stargazers)
+[![Watchers](https://img.shields.io/github/watchers/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle/watchers)
+[![Forks](https://img.shields.io/github/forks/DoctorLai/LogoTurtle.svg)](https://github.com/DoctorLai/LogoTurtle/network/members)
+
+</details>
 
 I learned Logo at a very young age. And here is a [PHP Online Interpreter for Logo](https://steakovercooked.com/Software.Logo),
 from the [PHPLogoInterpreter](https://doctorlai.github.io/PHPLogoInterpreter/) project.

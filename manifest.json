@@ -3,7 +3,7 @@
   "name": "Logo Turtle Graphics",
   "short_name": "LogoTurtle",
   "default_locale": "en",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "The Logo Programming (Turtle Graphics) in Chrome Extension.",
   "author": "justyy<dr.zhihua.lai@gmail.com>",
   "offline_enabled": true,

@@ -3,6 +3,29 @@
 All notable changes to this project are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
+## [1.3.1]
+
+This release fixes `FOR` and `GOTO`, and makes the download smaller.
+
+### Added
+
+- `store/` holds the Chrome Web Store description in 25 languages. Most visitors
+  to the store saw only one line.
+
+### Changed
+
+- The package leaves out the README's screenshots, which cuts the download from
+  1.4 MB to 0.5 MB.
+- Removed the `en_US` and `en_GB` locales. They were copies of `en`, but had
+  their own, much shorter, descriptions in the store.
+- The README folds its activity and language badges.
+
+### Fixed
+
+- `FOR` can count down, as in `for [i 5 1 -1]`. A step of zero or a fraction
+  below one is now an error. It used to freeze the popup.
+- `GOTO` finds labels that contain capital letters.
+
 ## [1.3.0]
 
 This release adds word wrap, copy buttons and a full-tab view to the popup.

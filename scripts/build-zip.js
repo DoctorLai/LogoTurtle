@@ -26,6 +26,10 @@ const outFile = path.join(outDir, `logoturtle-v${version}.zip`);
 const TOP_LEVEL_FILES = ["manifest.json", "main.html", "LICENSE"];
 const FOLDERS = ["js", "lang", "bs", "css", "images", "_locales"];
 
+// images/ also holds the README's screenshots: ship only what the extension shows.
+const page = fs.readFileSync(path.join(root, "main.html"), "utf8") + JSON.stringify(manifest);
+const isShipped = (file) => !file.startsWith("images/") || page.includes(file);
+
 const output = fs.createWriteStream(outFile);
 const archive = new ZipArchive({ zlib: { level: 9 } });
 
@@ -59,7 +63,7 @@ for (const file of TOP_LEVEL_FILES) {
 for (const folder of FOLDERS) {
 	const full = path.join(root, folder);
 	if (fs.existsSync(full)) {
-		archive.directory(full, folder);
+		archive.directory(full, folder, (entry) => isShipped(`${folder}/${entry.name}`) && entry);
 	} else {
 		console.warn(`skipping missing folder: ${folder}`);
 	}
