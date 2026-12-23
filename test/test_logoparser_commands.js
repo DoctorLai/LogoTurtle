@@ -115,6 +115,20 @@ describe("LogoParser - loops", function () {
 		expect(callsNamed(logo, "fd")).to.have.lengthOf(3); // 0, 5, 10
 	});
 
+	it("counts down in a FOR loop with a negative step", function () {
+		const { logo, parser } = runProgram("for [i 6 1 -2] [fd :i rt :repcount]");
+		expect(parser.getErr()).to.equal("");
+		expect(callsNamed(logo, "fd").map((c) => c.args[0])).to.deep.equal([6, 4, 2]);
+		expect(callsNamed(logo, "rt").map((c) => c.args[0])).to.deep.equal([1, 3, 5]);
+	});
+
+	it("rejects a FOR loop that would never end", function () {
+		for (const step of ["0", "0.5"]) {
+			const { parser } = runProgram(`for [i 1 5 ${step}] [stop]`);
+			expect(parser.getErr(), step).to.contain("For Syntax");
+		}
+	});
+
 	it("runs a DO/ELSE loop and takes the else branch when initially false", function () {
 		const { logo } = runProgram('make "n 9 do :n<3 [fd 1] else [fd 99]');
 		const fd = callsNamed(logo, "fd");
@@ -129,6 +143,12 @@ describe("LogoParser - control flow", function () {
 		const { logo, parser } = runProgram(src);
 		expect(parser.getErr()).to.equal("");
 		expect(callsNamed(logo, "fd")).to.have.lengthOf(3);
+	});
+
+	it("finds GOTO labels that contain capitals", function () {
+		const { logo, parser } = runProgram("goto @End fd 1 @End fd 2");
+		expect(parser.getErr()).to.equal("");
+		expect(callsNamed(logo, "fd").map((c) => c.args[0])).to.deep.equal([2]);
 	});
 
 	it("STOP halts execution", function () {
