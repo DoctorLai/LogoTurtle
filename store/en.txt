@@ -1,0 +1,56 @@
+🐢 Logo Turtle Graphics — Learn to Code by Drawing!
+
+Turn programming into play! LogoTurtle brings the classic LOGO programming language (turtle graphics) right into your browser. Type a few simple commands, press Ctrl+Enter, and watch a friendly turtle draw spirals, stars, fractals and more. It's a fun, hands-on first step into coding for kids, students, parents and teachers.
+
+✨ WHY YOU'LL LOVE IT
+• Instant results — write code and see the turtle draw immediately on the canvas.
+• Beginner-friendly — start with “FD 100 RT 90” and grow into loops, conditions and recursion.
+• Powerful yet simple — a real interpreter with variables, math, and your own procedures.
+• Built-in examples — copy ready-made drawings (chess board, fractal stars, spirals) and tinker.
+• Room to draw — open it in a browser tab and the canvas fills the window.
+• Saves your work — your program is remembered automatically between sessions.
+• Export your art — save your drawing as a PNG.
+• 25 languages — use the interface in your own language.
+
+🎨 WHAT YOU CAN DO
+• Move: FD/FORWARD, BK/BACKWARD, RT/RIGHT, LT/LEFT, HOME, SETXY, SETH
+• Pen & color: PU/PD, PENERASE, COLOR, WIDTH, RGB colors
+• Shapes: CIRCLE, ARC, SQUARE, RECT, DOT
+• Loops & logic: REPEAT, WHILE, DO, FOR, IF/ELSE, STOP, GOTO
+• Variables & math: MAKE, INC, DEC, plus expressions like :n+5, 360/:corner, parseInt(:random*3)
+• Your own commands: define procedures with TO … END — recursion included!
+• Special variables: :random, :repcount, :turtlex, :turtley, :turtleangle
+
+👨‍👩‍👧‍👦 PERFECT FOR
+• Kids taking their first steps in programming
+• Parents and teachers introducing computational thinking
+• Hobbyists who love generative art and fractals
+• Anyone rediscovering the joy of LOGO
+
+🔒 PRIVATE & SAFE BY DESIGN
+• No accounts, no ads, no tracking, no analytics.
+• Collects ZERO personal data — your programs stay on your device and in your own Chrome sync.
+• Built on Manifest V3 with a strict security policy (no remote code).
+• 100% free and open source (MIT).
+
+🚀 TRY IT NOW
+Open the extension and type:
+   repeat 100 [fd :repcount*3 rt 90]
+…then press Ctrl+Enter and watch the magic happen!
+
+Teach your kids programming the fun way — install Logo Turtle Graphics and start drawing with code today!
+
+⭐ Open source & contributions welcome: https://github.com/DoctorLai/LogoTurtle
+Tutorial: https://doctorlai.github.io/LogoTurtle/
+Online Version: https://steakovercooked.com/Software.Logo
+
+Support the development of this plugin:
+    https://buymeacoffee.com/y0btg5r
+    https://www.paypal.me/doctorlai/5
+    Bitcoin (Min 0.0001 BTC): 13Tosue7oQZfFhfefsowh5A34mUHtnpS7n
+    Ethereum (ETH or USDT): 0xa80a14E014C3a10ef50aa5Cd3FE22393181b1749
+    TRON (TRX, USDD, USDC or USDT): TL3SEY2dn4VfvMhvvygwY2MbpNv9JB5nte
+    BTS (Bitshares): doctorlai-uk
+    STEEM: @justyy
+    HIVE: @justyy
+    Solana: ZBj3WyfEeDagZFBS43uNcxoXq7qeJFheeDpjkMMFX6Q

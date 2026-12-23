@@ -1,0 +1,56 @@
+🐢 Logo Turtle Graphics — Impara a programmare disegnando!
+
+Trasforma la programmazione in un gioco! LogoTurtle porta il classico linguaggio di programmazione LOGO (la grafica della tartaruga) direttamente nel tuo browser. Scrivi qualche semplice comando, premi Ctrl+Enter e guarda una simpatica tartaruga disegnare spirali, stelle, frattali e altro ancora. È un primo passo divertente e concreto nella programmazione per bambini, studenti, genitori e insegnanti.
+
+✨ PERCHÉ TI PIACERÀ
+• Risultati immediati — scrivi il codice e vedi subito la tartaruga disegnare sulla tela.
+• Adatto ai principianti — inizia con “FD 100 RT 90” e passa a cicli, condizioni e ricorsione.
+• Potente ma semplice — un vero interprete con variabili, matematica e procedure create da te.
+• Esempi integrati — copia disegni già pronti (scacchiera, stelle frattali, spirali) e modificali a piacere.
+• Spazio per disegnare — aprilo in una scheda del browser e la tela riempie la finestra.
+• Salva il tuo lavoro — il programma viene ricordato automaticamente tra una sessione e l'altra.
+• Esporta le tue opere — salva il disegno come PNG.
+• 25 lingue — usa l'interfaccia nella tua lingua.
+
+🎨 COSA PUOI FARE
+• Movimento: FD/FORWARD, BK/BACKWARD, RT/RIGHT, LT/LEFT, HOME, SETXY, SETH
+• Penna e colore: PU/PD, PENERASE, COLOR, WIDTH, colori RGB
+• Forme: CIRCLE, ARC, SQUARE, RECT, DOT
+• Cicli e logica: REPEAT, WHILE, DO, FOR, IF/ELSE, STOP, GOTO
+• Variabili e matematica: MAKE, INC, DEC, più espressioni come :n+5, 360/:corner, parseInt(:random*3)
+• I tuoi comandi: definisci procedure con TO … END — ricorsione inclusa!
+• Variabili speciali: :random, :repcount, :turtlex, :turtley, :turtleangle
+
+👨‍👩‍👧‍👦 PERFETTO PER
+• Bambini che muovono i primi passi nella programmazione
+• Genitori e insegnanti che introducono il pensiero computazionale
+• Appassionati di arte generativa e frattali
+• Chiunque voglia riscoprire il piacere di LOGO
+
+🔒 PRIVATO E SICURO FIN DALLA PROGETTAZIONE
+• Niente account, niente pubblicità, niente tracciamento, niente analisi.
+• Non raccoglie ALCUN dato personale — i tuoi programmi restano sul tuo dispositivo e nella tua sincronizzazione di Chrome.
+• Basato su Manifest V3 con una rigorosa politica di sicurezza (nessun codice remoto).
+• 100% gratuito e open source (MIT).
+
+🚀 PROVALO ORA
+Apri l'estensione e scrivi:
+   repeat 100 [fd :repcount*3 rt 90]
+…poi premi Ctrl+Enter e guarda la magia!
+
+Insegna la programmazione ai tuoi figli in modo divertente — installa Logo Turtle Graphics e inizia oggi stesso a disegnare con il codice!
+
+⭐ Open source, i contributi sono benvenuti: https://github.com/DoctorLai/LogoTurtle
+Tutorial (in inglese): https://doctorlai.github.io/LogoTurtle/
+Versione online: https://steakovercooked.com/Software.Logo
+
+Sostieni lo sviluppo di questa estensione:
+    https://buymeacoffee.com/y0btg5r
+    https://www.paypal.me/doctorlai/5
+    Bitcoin (Min 0.0001 BTC): 13Tosue7oQZfFhfefsowh5A34mUHtnpS7n
+    Ethereum (ETH or USDT): 0xa80a14E014C3a10ef50aa5Cd3FE22393181b1749
+    TRON (TRX, USDD, USDC or USDT): TL3SEY2dn4VfvMhvvygwY2MbpNv9JB5nte
+    BTS (Bitshares): doctorlai-uk
+    STEEM: @justyy
+    HIVE: @justyy
+    Solana: ZBj3WyfEeDagZFBS43uNcxoXq7qeJFheeDpjkMMFX6Q

@@ -1,0 +1,56 @@
+🐢 Logo Turtle Graphics — לומדים לתכנת בציור!
+
+הפכו את התכנות למשחק! LogoTurtle מביא את שפת התכנות הקלאסית LOGO (גרפיקת צב) ישירות לדפדפן שלכם. הקלידו כמה פקודות פשוטות, הקישו Ctrl+Enter, וצפו בצב ידידותי מצייר ספירלות, כוכבים, פרקטלים ועוד. זהו צעד ראשון מהנה ומעשי בעולם התכנות לילדים, לתלמידים, להורים ולמורים.
+
+✨ למה תאהבו אותו
+• תוצאות מיידיות — כתבו קוד וראו את הצב מצייר מיד על הקנבס.
+• ידידותי למתחילים — התחילו עם “FD 100 RT 90” והתקדמו ללולאות, לתנאים ולרקורסיה.
+• חזק אך פשוט — מפרש אמיתי עם משתנים, חישובים ופרוצדורות משלכם.
+• דוגמאות מובנות — העתיקו ציורים מוכנים (לוח שחמט, כוכבים פרקטליים, ספירלות) ושחקו איתם.
+• מקום לצייר — פתחו אותו בכרטיסייה בדפדפן והקנבס ימלא את החלון.
+• שומר את העבודה שלכם — התוכנית נשמרת אוטומטית בין הפעלות.
+• ייצוא היצירות — שמרו את הציור כקובץ PNG.
+• 25 שפות — השתמשו בממשק בשפה שלכם.
+
+🎨 מה אפשר לעשות
+• תנועה: FD/FORWARD, BK/BACKWARD, RT/RIGHT, LT/LEFT, HOME, SETXY, SETH
+• עט וצבע: PU/PD, PENERASE, COLOR, WIDTH, צבעי RGB
+• צורות: CIRCLE, ARC, SQUARE, RECT, DOT
+• לולאות ולוגיקה: REPEAT, WHILE, DO, FOR, IF/ELSE, STOP, GOTO
+• משתנים וחישובים: MAKE, INC, DEC וגם ביטויים כמו :n+5, 360/:corner, parseInt(:random*3)
+• פקודות משלכם: הגדירו פרוצדורות עם TO … END — כולל רקורסיה!
+• משתנים מיוחדים: :random, :repcount, :turtlex, :turtley, :turtleangle
+
+👨‍👩‍👧‍👦 מושלם עבור
+• ילדים שעושים את צעדיהם הראשונים בתכנות
+• הורים ומורים שמלמדים חשיבה חישובית
+• חובבים שאוהבים אמנות גנרטיבית ופרקטלים
+• כל מי שרוצה לגלות מחדש את ההנאה שב-LOGO
+
+🔒 פרטי ובטוח מיסודו
+• בלי חשבונות, בלי פרסומות, בלי מעקב, בלי ניתוח נתונים.
+• לא אוסף שום מידע אישי — התוכניות שלכם נשארות במכשיר שלכם ובסנכרון Chrome שלכם.
+• מבוסס על Manifest V3 עם מדיניות אבטחה מחמירה (ללא קוד מרוחק).
+• 100% חינם וקוד פתוח (MIT).
+
+🚀 נסו עכשיו
+פתחו את התוסף והקלידו:
+   repeat 100 [fd :repcount*3 rt 90]
+…ואז הקישו Ctrl+Enter וצפו בקסם!
+
+למדו את הילדים לתכנת בדרך מהנה — התקינו את Logo Turtle Graphics והתחילו לצייר בקוד עוד היום!
+
+⭐ קוד פתוח, תרומות קוד יתקבלו בברכה: https://github.com/DoctorLai/LogoTurtle
+מדריך (באנגלית): https://doctorlai.github.io/LogoTurtle/
+גרסה מקוונת: https://steakovercooked.com/Software.Logo
+
+תמכו בפיתוח התוסף הזה:
+    https://buymeacoffee.com/y0btg5r
+    https://www.paypal.me/doctorlai/5
+    Bitcoin (Min 0.0001 BTC): 13Tosue7oQZfFhfefsowh5A34mUHtnpS7n
+    Ethereum (ETH or USDT): 0xa80a14E014C3a10ef50aa5Cd3FE22393181b1749
+    TRON (TRX, USDD, USDC or USDT): TL3SEY2dn4VfvMhvvygwY2MbpNv9JB5nte
+    BTS (Bitshares): doctorlai-uk
+    STEEM: @justyy
+    HIVE: @justyy
+    Solana: ZBj3WyfEeDagZFBS43uNcxoXq7qeJFheeDpjkMMFX6Q

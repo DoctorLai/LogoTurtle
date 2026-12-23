@@ -1,0 +1,56 @@
+🐢 Logo Turtle Graphics — 그림을 그리며 코딩을 배워요!
+
+프로그래밍을 놀이로 바꿔 보세요! LogoTurtle은 고전적인 LOGO 프로그래밍 언어(터틀 그래픽)를 브라우저에서 바로 쓸 수 있게 해 줍니다. 간단한 명령 몇 개를 입력하고 Ctrl+Enter를 누르면 귀여운 거북이가 나선, 별, 프랙털 등을 그립니다. 어린이, 학생, 부모, 교사를 위한 재미있고 실습 중심의 코딩 첫걸음입니다.
+
+✨ 이런 점이 좋아요
+• 즉각적인 결과 — 코드를 쓰면 거북이가 캔버스에 바로 그림을 그립니다.
+• 초보자에게 쉬움 — “FD 100 RT 90”으로 시작해 반복문, 조건문, 재귀까지 나아가세요.
+• 강력하지만 간단함 — 변수, 수학, 나만의 프로시저를 지원하는 진짜 인터프리터입니다.
+• 내장 예제 — 준비된 그림(체스판, 프랙털 별, 나선)을 복사해 마음껏 바꿔 보세요.
+• 넓은 그리기 공간 — 브라우저 탭에서 열면 캔버스가 창을 가득 채웁니다.
+• 작업 저장 — 프로그램이 자동으로 저장되어 다음에도 그대로 남아 있습니다.
+• 작품 내보내기 — 그림을 PNG로 저장하세요.
+• 25개 언어 — 내 언어로 인터페이스를 사용하세요.
+
+🎨 할 수 있는 일
+• 이동: FD/FORWARD, BK/BACKWARD, RT/RIGHT, LT/LEFT, HOME, SETXY, SETH
+• 펜과 색상: PU/PD, PENERASE, COLOR, WIDTH, RGB 색상
+• 도형: CIRCLE, ARC, SQUARE, RECT, DOT
+• 반복과 논리: REPEAT, WHILE, DO, FOR, IF/ELSE, STOP, GOTO
+• 변수와 수학: MAKE, INC, DEC 및 :n+5, 360/:corner, parseInt(:random*3) 같은 식
+• 나만의 명령: TO … END로 프로시저를 정의하세요 — 재귀도 됩니다!
+• 특수 변수: :random, :repcount, :turtlex, :turtley, :turtleangle
+
+👨‍👩‍👧‍👦 이런 분께 추천합니다
+• 프로그래밍을 처음 시작하는 어린이
+• 컴퓨팅 사고력을 가르치는 부모와 교사
+• 생성 예술과 프랙털을 좋아하는 취미 사용자
+• LOGO의 즐거움을 다시 느끼고 싶은 모든 분
+
+🔒 개인정보를 지키는 안전한 설계
+• 계정 없음, 광고 없음, 추적 없음, 분석 없음.
+• 개인 데이터를 전혀 수집하지 않습니다 — 프로그램은 사용자의 기기와 사용자의 Chrome 동기화에만 보관됩니다.
+• 엄격한 보안 정책을 갖춘 Manifest V3 기반(원격 코드 없음).
+• 100% 무료 오픈 소스(MIT).
+
+🚀 지금 해 보세요
+확장 프로그램을 열고 입력하세요:
+   repeat 100 [fd :repcount*3 rt 90]
+…그런 다음 Ctrl+Enter를 누르고 마법을 감상하세요!
+
+아이에게 재미있게 프로그래밍을 가르쳐 보세요 — Logo Turtle Graphics를 설치하고 오늘 바로 코드로 그림을 그려 보세요!
+
+⭐ 오픈 소스, 기여를 환영합니다: https://github.com/DoctorLai/LogoTurtle
+튜토리얼(영어): https://doctorlai.github.io/LogoTurtle/
+온라인 버전: https://steakovercooked.com/Software.Logo
+
+이 확장 프로그램의 개발을 후원해 주세요:
+    https://buymeacoffee.com/y0btg5r
+    https://www.paypal.me/doctorlai/5
+    Bitcoin (Min 0.0001 BTC): 13Tosue7oQZfFhfefsowh5A34mUHtnpS7n
+    Ethereum (ETH or USDT): 0xa80a14E014C3a10ef50aa5Cd3FE22393181b1749
+    TRON (TRX, USDD, USDC or USDT): TL3SEY2dn4VfvMhvvygwY2MbpNv9JB5nte
+    BTS (Bitshares): doctorlai-uk
+    STEEM: @justyy
+    HIVE: @justyy
+    Solana: ZBj3WyfEeDagZFBS43uNcxoXq7qeJFheeDpjkMMFX6Q

@@ -341,7 +341,7 @@ class LogoParser {
 						return false;
 					}
 					// get the label name
-					let label_1 = word_next.substring(1);
+					let label_1 = word_next.substring(1).toLowerCase();
 					// not a valid variable name
 					if (!this.labels[label_1]) {
 						this.pushErr(word, LOGO_ERR_INVALID_LABEL);
@@ -826,10 +826,16 @@ class LogoParser {
 						for_stop = parseInt(for_stop);
 						for_step = parseInt(for_step);
 						// beware of endless loop ^_^
-						for (let for_loop = for_start; for_loop <= for_stop; for_loop += for_step) {
+						if (for_step == 0) {
+							this.pushErr(word, LOGO_ERR_INVALID_FOR);
+							return false;
+						}
+						// a negative step counts down
+						const more = (x) => (for_step > 0 ? x <= for_stop : x >= for_stop);
+						for (let for_loop = for_start; more(for_loop); for_loop += for_step) {
 							// update repeat count
-							this.addVar("repcount", for_loop - for_start + 1);
-							this.addVar("REPCOUNT", for_loop - for_start + 1);
+							this.addVar("repcount", Math.abs(for_loop - for_start) + 1);
+							this.addVar("REPCOUNT", Math.abs(for_loop - for_start) + 1);
 							if (for_var != "") {
 								this.vars[for_var] = for_loop;
 							}
