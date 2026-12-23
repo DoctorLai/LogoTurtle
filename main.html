@@ -54,12 +54,14 @@
         <li><a id="text_help" href="#tabs-help">Help</a></li>
         <li><a id="text_log" href="#tabs-log">Log</a></li>        
       </ul>
+      <a id="open_tab" href="main.html" target=_blank>Open in new tab</a>
       <div id="tabs-canvas">
         <img id=turtle src="images/turtle.png" />
         <canvas id="logo" class='canvas' width=500 height=480 style='border: 1px dashed'>          
         </canvas>        
         <span style='float:right'>
-          <textarea class='form-control'wrap='off' placeholder='e.g. FD 10 RT 90' id='console' style='width:240px; height: 465px' rows=6></textarea>
+          <textarea class='form-control'wrap='off' placeholder='e.g. FD 10 RT 90' id='console' style='width:240px; height: 443px' rows=6></textarea>
+          <label class='wordwrap'><input type='checkbox' id='wordwrap'> <span id='text_word_wrap'>Word wrap</span></label>
           <span style='float:right'>
             <span style='cursor:pointer' id="run">[Ctrl + Enter]</span> - 
             <a id='download' style='cursor:pointer'  target=_blank>[↓]</a> - 
@@ -133,7 +135,7 @@ to star :size :small
     if :size&lt;:small [stop]
     repeat 5 [fd :size star :size*0.3 :small rt 144]
 end
-star 200 10
+star 160 10
 </pre>
 </li> 
 <li>
@@ -154,6 +156,7 @@ to randomwalk
     if :r==2 [lt 90 fd 20]
   ]   
 end
+randomwalk
 </pre>
 </li>
 <li>
@@ -165,6 +168,7 @@ to spiral
     fd :n rt 90
   ]
 end
+spiral
 </pre>
 </li>  
 <li><pre>

@@ -37,6 +37,15 @@ describe("i18n registry", function () {
 		expect(Object.keys(window.LOGO_I18N)).to.have.lengthOf(25);
 	});
 
+	it("has the same strings in every language", function () {
+		const { LOGO_I18N } = loadWindow();
+		const expected = Object.keys(LOGO_I18N["en-us"].dict).sort();
+		for (const [code, { dict }] of Object.entries(LOGO_I18N)) {
+			expect(Object.keys(dict).sort(), code).to.deep.equal(expected);
+			expect(Object.values(dict), code).to.not.include("");
+		}
+	});
+
 	it("populates the language dropdown from the registry", function () {
 		const window = loadWindow();
 		window.populate_languages();

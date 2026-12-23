@@ -23,6 +23,18 @@
 textarea {
 	resize: none;
 }
+#open_tab {
+	position: absolute;
+	top: 14px;
+	right: 18px;
+	text-decoration: underline;
+}
+.wordwrap {
+	display: block;
+	height: 22px;
+	margin: 0;
+	font-weight: normal;
+}
 pre {
 	width: 99%;
 }

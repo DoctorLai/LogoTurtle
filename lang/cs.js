@@ -25,5 +25,8 @@ LOGO_I18N["cs"] = {
 		api_finished: "API dokončeno",
 		calling: "Volání",
 		proudly_brought_to_you_by: "Vyvinul",
+		word_wrap: "Zalamování řádků",
+		copy: "Kopírovat",
+		open_tab: "Otevřít na nové kartě",
 	},
 };

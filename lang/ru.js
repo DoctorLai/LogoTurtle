@@ -25,5 +25,8 @@ LOGO_I18N["ru"] = {
 		api_finished: "API завершён",
 		calling: "Вызов",
 		proudly_brought_to_you_by: "Разработано",
+		word_wrap: "Перенос по словам",
+		copy: "Копировать",
+		open_tab: "Открыть в новой вкладке",
 	},
 };

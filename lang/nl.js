@@ -25,5 +25,8 @@ LOGO_I18N["nl"] = {
 		api_finished: "API voltooid",
 		calling: "Aanroepen",
 		proudly_brought_to_you_by: "Ontwikkeld door",
+		word_wrap: "Automatische terugloop",
+		copy: "Kopiëren",
+		open_tab: "Openen in nieuw tabblad",
 	},
 };

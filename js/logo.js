@@ -10,21 +10,53 @@ const logit = (msg) => {
 };
 
 // save settings
-const saveSettings = (showMsg = true) => {
+const saveSettings = (showMsg = true, onSaved = null) => {
 	let settings = {};
 	settings["lang"] = $("select#lang").val();
 	settings["console"] = $("textarea#console").val().trim();
 	settings["procedures"] = $("textarea#procedures").val().trim();
+	settings["wordwrap"] = $("input#wordwrap").prop("checked");
 	chrome.storage.sync.set(
 		{
 			logosettings: settings,
 		},
 		function () {
+			const error = chrome.runtime.lastError;
+			if (error) {
+				// e.g. the program is too long to save
+				const msg = "Not saved: " + error.message;
+				$("div#status").append(" " + msg);
+				if (showMsg || onSaved) {
+					alert(msg);
+				}
+				return;
+			}
 			if (showMsg) {
 				alert(get_text("alert_save"));
 			}
+			if (onSaved) {
+				onSaved();
+			}
 		}
 	);
+};
+
+// wrap long lines in the source box when the option is ticked
+const applyWordWrap = () => {
+	$("textarea#console").attr("wrap", $("input#wordwrap").prop("checked") ? "soft" : "off");
+};
+
+// add a copy button above each example in the help tab
+const addCopyButtons = () => {
+	$("#tabs-help pre").each(function () {
+		const source = $(this).text().trim();
+		const button = $("<button type='button' class='btn btn-default btn-xs copy'>Copy</button>");
+		button.insertBefore(this).click(async () => {
+			await navigator.clipboard.writeText(source);
+			button.text("✓");
+			setTimeout(() => button.text(get_text("copy")), 1000);
+		});
+	});
 };
 
 // on document ready
@@ -37,6 +69,7 @@ document.addEventListener(
 		});
 		// build the language dropdown from the i18n registry
 		populate_languages();
+		addCopyButtons();
 		let canvas = document.getElementById("logo");
 		let logo = new LogoCanvas(canvas, $("#turtle"));
 		let log = $("textarea#about");
@@ -89,6 +122,20 @@ document.addEventListener(
 			},
 			false
 		);
+		$("input#wordwrap").change(function () {
+			applyWordWrap();
+			saveSettings(false);
+		});
+		// open the extension in a browser tab, which closes the popup: save the program first
+		$("a#open_tab").click(function (e) {
+			e.preventDefault();
+			saveSettings(false, () => chrome.tabs.create({ url: "main.html" }));
+		});
+		chrome.tabs.getCurrent((tab) => {
+			if (tab) {
+				$("a#open_tab").hide();
+			}
+		});
 		// load settings
 		chrome.storage.sync.get("logosettings", function (data) {
 			if (data && data.logosettings) {
@@ -99,6 +146,8 @@ document.addEventListener(
 				$("select#lang").val(lang);
 				$("textarea#console").val(console);
 				$("textarea#procedures").val(procedures);
+				$("input#wordwrap").prop("checked", settings["wordwrap"] === true);
+				applyWordWrap();
 			} else {
 				// first time set default parameters
 			}

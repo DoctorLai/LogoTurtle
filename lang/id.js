@@ -25,5 +25,8 @@ LOGO_I18N["id"] = {
 		api_finished: "API selesai",
 		calling: "Memanggil",
 		proudly_brought_to_you_by: "Dikembangkan oleh",
+		word_wrap: "Bungkus teks",
+		copy: "Salin",
+		open_tab: "Buka di tab baru",
 	},
 };

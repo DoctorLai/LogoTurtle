@@ -25,5 +25,8 @@ LOGO_I18N["uk"] = {
 		api_finished: "API завершено",
 		calling: "Виклик",
 		proudly_brought_to_you_by: "Розроблено",
+		word_wrap: "Перенесення по словах",
+		copy: "Копіювати",
+		open_tab: "Відкрити в новій вкладці",
 	},
 };

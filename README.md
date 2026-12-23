@@ -45,8 +45,8 @@ from the [PHPLogoInterpreter](https://doctorlai.github.io/PHPLogoInterpreter/) p
   **without `eval()`**, so the extension is fully **Manifest V3** compliant.
 - 🌍 **25 UI languages** out of the box, contributed through a simple
   translation registry.
-- 💾 Your program, global procedures and language are saved automatically via
-  `chrome.storage.sync`.
+- 💾 Your program, global procedures and settings are saved automatically via
+  `chrome.storage.sync`, up to about 8 KB in total.
 - 🔒 **Privacy-first**: no tracking, no analytics, no remote code. See
   [PRIVACY.md](PRIVACY.md).
 - 🖼️ Export your drawing as a PNG.
@@ -75,6 +75,8 @@ tested) via
 
 Open the popup, type your program into the console box and press **Ctrl + Enter**
 to run it. Expressions must not contain spaces (e.g. write `:n+5`, not `:n + 5`).
+Tick **Word wrap** to wrap long lines, or click **Open in new tab** to use the
+extension in a full browser tab.
 
 ### Examples
 
@@ -90,7 +92,7 @@ to star :size :small
   if :size<:small [stop]
   repeat 5 [fd :size star :size*0.3 :small rt 144]
 end
-star 200 10
+star 160 10
 ```
 
 ```logo

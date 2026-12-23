@@ -25,5 +25,8 @@ LOGO_I18N["hi"] = {
 		api_finished: "API समाप्त",
 		calling: "कॉल कर रहे हैं",
 		proudly_brought_to_you_by: "द्वारा विकसित",
+		word_wrap: "वर्ड रैप",
+		copy: "कॉपी करें",
+		open_tab: "नए टैब में खोलें",
 	},
 };

@@ -25,5 +25,8 @@ LOGO_I18N["zh-tw"] = {
 		api_finished: "API完成",
 		calling: "正在調用",
 		proudly_brought_to_you_by: "開發：",
+		word_wrap: "自動換行",
+		copy: "複製",
+		open_tab: "在新分頁中開啟",
 	},
 };

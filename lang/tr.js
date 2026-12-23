@@ -25,5 +25,8 @@ LOGO_I18N["tr"] = {
 		api_finished: "API tamamlandı",
 		calling: "Çağrılıyor",
 		proudly_brought_to_you_by: "Geliştiren",
+		word_wrap: "Sözcük kaydırma",
+		copy: "Kopyala",
+		open_tab: "Yeni sekmede aç",
 	},
 };

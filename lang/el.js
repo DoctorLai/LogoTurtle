@@ -25,5 +25,8 @@ LOGO_I18N["el"] = {
 		api_finished: "Το API ολοκληρώθηκε",
 		calling: "Κλήση",
 		proudly_brought_to_you_by: "Αναπτύχθηκε από",
+		word_wrap: "Αναδίπλωση λέξεων",
+		copy: "Αντιγραφή",
+		open_tab: "Άνοιγμα σε νέα καρτέλα",
 	},
 };

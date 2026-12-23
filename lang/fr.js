@@ -25,5 +25,8 @@ LOGO_I18N["fr"] = {
 		api_finished: "API terminée",
 		calling: "Appel en cours",
 		proudly_brought_to_you_by: "Développé par",
+		word_wrap: "Retour automatique à la ligne",
+		copy: "Copier",
+		open_tab: "Ouvrir dans un nouvel onglet",
 	},
 };

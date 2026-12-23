@@ -25,5 +25,8 @@ LOGO_I18N["sv"] = {
 		api_finished: "API slutfört",
 		calling: "Anropar",
 		proudly_brought_to_you_by: "Utvecklad av",
+		word_wrap: "Automatisk radbrytning",
+		copy: "Kopiera",
+		open_tab: "Öppna i ny flik",
 	},
 };

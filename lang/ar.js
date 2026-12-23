@@ -25,5 +25,8 @@ LOGO_I18N["ar"] = {
 		api_finished: "اكتملت واجهة البرمجة",
 		calling: "جارٍ الاتصال",
 		proudly_brought_to_you_by: "تم التطوير بواسطة",
+		word_wrap: "التفاف النص",
+		copy: "نسخ",
+		open_tab: "فتح في علامة تبويب جديدة",
 	},
 };
