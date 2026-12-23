@@ -15,7 +15,7 @@ LOGO_I18N["vi"] = {
 		help: "Trợ giúp",
 		canvas: "Khung vẽ",
 		save: "Lưu",
-		alert_save: "Đã lưu cài đặt (bắt buộc: tải lại tiện ích)",
+		alert_save: "Đã lưu cài đặt",
 		ui_language: "Ngôn ngữ giao diện",
 		setting: "Cài đặt",
 		log: "Nhật ký",

@@ -15,7 +15,7 @@ LOGO_I18N["pt"] = {
 		help: "Ajuda",
 		canvas: "Tela",
 		save: "Salvar",
-		alert_save: "Configurações salvas (necessário: recarregar a extensão)",
+		alert_save: "Configurações salvas",
 		ui_language: "Idioma da interface",
 		setting: "Configurações",
 		log: "Registro",

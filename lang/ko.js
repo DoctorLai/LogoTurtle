@@ -15,7 +15,7 @@ LOGO_I18N["ko"] = {
 		help: "도움말",
 		canvas: "캔버스",
 		save: "저장",
-		alert_save: "설정이 저장되었습니다 (확장 프로그램을 다시 로드해야 합니다)",
+		alert_save: "설정이 저장되었습니다",
 		ui_language: "인터페이스 언어",
 		setting: "설정",
 		log: "로그",

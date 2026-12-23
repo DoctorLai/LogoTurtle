@@ -84,7 +84,7 @@
         <h4 id='text_logs'>Logs</h4>
         <p><a href="https://buymeacoffee.com/y0btg5r" target="_blank"><img src="images/lato-blue.png" alt="Buy Me A Coffee" style="height: 51px !important;width: 217px !important;" ></a></p>
         <ul>
-          <li>v1.3.1: FOR loops can count down, GOTO labels can contain capitals, and the download is smaller</li>
+          <li>v1.3.1: FOR loops can count down, GOTO can jump out of loops, DOT uses the pen colour, and the download is smaller</li>
           <li>v1.3.0: Add word wrap, copy buttons for the examples, and open in new tab; warn when a program cannot be saved</li>
           <li>v1.2.0: Fix consecutive comments, similar variable names, and endless recursion; add an <a target=_blank href="https://doctorlai.github.io/LogoTurtle/">online tutorial</a></li>
           <li>v1.1.0: New ARC command, PENSIZE alias, project metadata, CI, badges, and security docs</li>
@@ -188,17 +188,17 @@ repeat 36[repeat 36[fd 10 pu fd 10 pd rt 10]lt 10]
 repeat 72[repeat 4[repeat 4[fd 10 pu fd 20 pd fd 10] rt 90]lt 5]
 </pre></li>  
 <li><pre>
-  rt 10
-  goto @start
-  repeat [5 fd 100 rt 144]
-  @start
-  make "i 0
-  @hello
-  fd 100
-  rt 90
-  make "i :i+1
-  if :i<4  [goto @hello] 
-  fd 100  
+rt 10
+goto @start
+repeat 5 [fd 100 rt 144]
+@start
+make "i 0
+@hello
+fd 100
+rt 90
+make "i :i+1
+if :i<4 [goto @hello]
+fd 100
 </pre></li>
 </ul>
         <h4 id='supported_commands'>Support Commands</h4>

@@ -15,7 +15,7 @@ LOGO_I18N["pl"] = {
 		help: "Pomoc",
 		canvas: "Płótno",
 		save: "Zapisz",
-		alert_save: "Ustawienia zapisane (wymagane: przeładuj rozszerzenie)",
+		alert_save: "Ustawienia zapisane",
 		ui_language: "Język interfejsu",
 		setting: "Ustawienia",
 		log: "Dziennik",

@@ -15,7 +15,7 @@ LOGO_I18N["zh-cn"] = {
 		help: "帮助",
 		canvas: "画布",
 		save: "保存",
-		alert_save: "已经保存好，可能需要重新启动程序。",
+		alert_save: "已经保存好。",
 		ui_language: "界面语言",
 		setting: "设置",
 		log: "记录",

@@ -15,7 +15,7 @@ LOGO_I18N["en-us"] = {
 		help: "Help",
 		canvas: "Canvas",
 		save: "Save",
-		alert_save: "Settings Saved (Required: Reload Extension)",
+		alert_save: "Settings Saved",
 		ui_language: "UI Language",
 		setting: "Setting",
 		log: "Log",

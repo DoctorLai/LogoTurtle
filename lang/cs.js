@@ -15,7 +15,7 @@ LOGO_I18N["cs"] = {
 		help: "Nápověda",
 		canvas: "Plátno",
 		save: "Uložit",
-		alert_save: "Nastavení uloženo (vyžadováno: znovu načíst rozšíření)",
+		alert_save: "Nastavení uloženo",
 		ui_language: "Jazyk rozhraní",
 		setting: "Nastavení",
 		log: "Protokol",

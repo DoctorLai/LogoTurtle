@@ -7,7 +7,7 @@ const fs = require("fs");
 const path = require("path");
 const { JSDOM } = require("jsdom");
 const { expect } = require("chai");
-const { runProgram, callsNamed } = require("./helpers/logo_harness");
+const { LogoParser, createMockLogo, runProgram, callsNamed } = require("./helpers/logo_harness");
 
 const read = (file) => fs.readFileSync(path.join(__dirname, "..", file), "utf8");
 
@@ -78,6 +78,15 @@ describe("popup", function () {
 		expect(log[0][1]).to.match(/^cs ht\nto star [^]*\nstar 160 10$/);
 	});
 
+	it("copies each example with the indentation that the Help tab shows", async function () {
+		const { $, log } = await openPopup();
+		$("#tabs-help button.copy").click();
+		const shown = $("#tabs-help pre").get();
+		expect(log.map(([, copied]) => copied)).to.deep.equal(
+			shown.map(({ textContent }) => textContent.trimEnd())
+		);
+	});
+
 	it("shows only examples that draw something when they are run", async function () {
 		const { $ } = await openPopup();
 		for (const { textContent } of $("#tabs-help pre").get()) {
@@ -85,6 +94,12 @@ describe("popup", function () {
 			expect(parser.getErr(), textContent).to.equal("");
 			expect(callsNamed(logo, "fd"), textContent).to.not.have.lengthOf(0);
 		}
+	});
+
+	it("shows an error as text, not as HTML", async function () {
+		const { $ } = await openPopup();
+		new LogoParser(createMockLogo(), null, $("#status")).updateStatus("Error: <img/src=x>");
+		expect($("#status").text()).to.contain("Error: <img/src=x>");
 	});
 
 	it("reports a failed save instead of claiming success", async function () {
