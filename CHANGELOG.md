@@ -3,6 +3,25 @@
 All notable changes to this project are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
+## [1.3.0]
+
+This release adds word wrap, copy buttons and a full-tab view to the popup.
+
+### Added
+
+- **Word wrap** option for the source box. The extension remembers the choice.
+- **Copy** button for each example in the Help tab.
+- **Open in new tab** link, which opens the extension in a browser tab and keeps
+  the current program. In the tab, the canvas and the source box fill the window.
+
+### Fixed
+
+- The extension now says so when it cannot save, for example because the program
+  is longer than about 8 KB. **Save** used to report success, and the program was
+  lost when the popup closed.
+- The random walk and spiral examples in the Help tab now draw something when you
+  run them, and the fractal star fits on the canvas.
+
 ## [1.2.0]
 
 This release fixes interpreter bugs and adds an online tutorial.

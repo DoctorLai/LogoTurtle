@@ -25,5 +25,8 @@ LOGO_I18N["ko"] = {
 		api_finished: "API 완료",
 		calling: "호출 중",
 		proudly_brought_to_you_by: "개발자",
+		word_wrap: "자동 줄 바꿈",
+		copy: "복사",
+		open_tab: "새 탭에서 열기",
 	},
 };

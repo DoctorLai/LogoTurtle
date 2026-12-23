@@ -33,6 +33,32 @@ class LogoCanvas {
 		this.penmode = "pen";
 	}
 
+	// change the size, and keep the drawing, the turtle and the pen
+	resize(width, height) {
+		// even sizes keep the centre on a whole pixel
+		width = 2 * Math.floor(width / 2);
+		height = 2 * Math.floor(height / 2);
+		const hidden = !width || !height;
+		if (hidden || (width == this.width && height == this.height)) {
+			return;
+		}
+		const drawing = this.ctx.getImageData(0, 0, this.width, this.height);
+		this.canvas.width = width;
+		this.canvas.height = height;
+		this.ctx.putImageData(drawing, (width - this.width) / 2, (height - this.height) / 2);
+		this.width = width;
+		this.height = height;
+		this.cx = width / 2;
+		this.cy = height / 2;
+		this.setTurtle(this.x, this.y);
+		// a new size resets the pen
+		this.setLineWidth(this.lineWidth);
+		this.setLineColor(this.lineColor);
+		if (this.penmode == "eraser") {
+			this.eraser();
+		}
+	}
+
 	// error messages;
 	getErr() {
 		return this.error;

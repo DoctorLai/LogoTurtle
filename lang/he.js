@@ -25,5 +25,8 @@ LOGO_I18N["he"] = {
 		api_finished: "ה-API הסתיים",
 		calling: "מתבצעת קריאה",
 		proudly_brought_to_you_by: "פותח על ידי",
+		word_wrap: "גלישת שורות",
+		copy: "העתקה",
+		open_tab: "פתיחה בכרטיסייה חדשה",
 	},
 };

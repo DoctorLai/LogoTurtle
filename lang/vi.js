@@ -25,5 +25,8 @@ LOGO_I18N["vi"] = {
 		api_finished: "API hoàn tất",
 		calling: "Đang gọi",
 		proudly_brought_to_you_by: "Phát triển bởi",
+		word_wrap: "Tự động xuống dòng",
+		copy: "Sao chép",
+		open_tab: "Mở trong thẻ mới",
 	},
 };

@@ -26,6 +26,9 @@ const translation = (lang) => {
 	translate_text($("div#chess_board"), lang, "chess_board");
 	translate_text($("div#frac_star"), lang, "frac_star");
 	translate_text($("button#setting_save_btn"), lang, "save");
+	translate_text($("span#text_word_wrap"), lang, "word_wrap");
+	translate_text($("button.copy"), lang, "copy");
+	translate_text($("a#open_tab"), lang, "open_tab");
 	translate_text($("span#proudly_brought_to_you_by"), lang, "proudly_brought_to_you_by");
 };
 

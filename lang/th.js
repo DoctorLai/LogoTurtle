@@ -25,5 +25,8 @@ LOGO_I18N["th"] = {
 		api_finished: "API เสร็จสิ้น",
 		calling: "กำลังเรียก",
 		proudly_brought_to_you_by: "พัฒนาโดย",
+		word_wrap: "ตัดบรรทัดอัตโนมัติ",
+		copy: "คัดลอก",
+		open_tab: "เปิดในแท็บใหม่",
 	},
 };

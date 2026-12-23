@@ -25,5 +25,8 @@ LOGO_I18N["fa"] = {
 		api_finished: "API به پایان رسید",
 		calling: "در حال فراخوانی",
 		proudly_brought_to_you_by: "توسعه‌یافته توسط",
+		word_wrap: "شکستن خودکار خط",
+		copy: "کپی",
+		open_tab: "باز کردن در برگه جدید",
 	},
 };

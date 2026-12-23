@@ -25,5 +25,8 @@ LOGO_I18N["ja"] = {
 		api_finished: "API 完了",
 		calling: "呼び出し中",
 		proudly_brought_to_you_by: "開発者",
+		word_wrap: "右端で折り返す",
+		copy: "コピー",
+		open_tab: "新しいタブで開く",
 	},
 };

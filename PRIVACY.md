@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: 2026-12-22_
+_Last updated: 2026-12-23_
 
 LogoTurtle ("the extension") is an open-source LOGO (turtle graphics)
 interpreter that runs entirely inside your browser. Your privacy matters, and
@@ -23,6 +23,7 @@ To remember your work between sessions, the extension saves the following using
 Chrome's built-in storage API (`chrome.storage.sync`):
 
 - Your selected **UI language**.
+- Whether **word wrap** is on.
 - The contents of the **console** editor (your LOGO program).
 - The contents of the **Global Procedures** editor.
 
@@ -38,6 +39,8 @@ The extension requests a single permission:
 
 It does **not** request access to your browsing history, tabs, web page
 content, clipboard, location, camera, microphone, or any other sensitive data.
+The **Copy** buttons in the Help tab put an example on the clipboard only when
+you click them.
 
 ## Network usage
 
