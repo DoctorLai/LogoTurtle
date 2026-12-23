@@ -15,7 +15,7 @@ LOGO_I18N["he"] = {
 		help: "עזרה",
 		canvas: "קנבס",
 		save: "שמירה",
-		alert_save: "ההגדרות נשמרו (נדרש: טען מחדש את ההרחבה)",
+		alert_save: "ההגדרות נשמרו",
 		ui_language: "שפת הממשק",
 		setting: "הגדרות",
 		log: "יומן",

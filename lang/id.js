@@ -15,7 +15,7 @@ LOGO_I18N["id"] = {
 		help: "Bantuan",
 		canvas: "Kanvas",
 		save: "Simpan",
-		alert_save: "Pengaturan disimpan (wajib: muat ulang ekstensi)",
+		alert_save: "Pengaturan disimpan",
 		ui_language: "Bahasa antarmuka",
 		setting: "Pengaturan",
 		log: "Log",

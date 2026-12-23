@@ -15,7 +15,7 @@ LOGO_I18N["sv"] = {
 		help: "Hjälp",
 		canvas: "Arbetsyta",
 		save: "Spara",
-		alert_save: "Inställningarna sparade (krävs: ladda om tillägget)",
+		alert_save: "Inställningarna sparade",
 		ui_language: "Gränssnittsspråk",
 		setting: "Inställningar",
 		log: "Logg",

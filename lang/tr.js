@@ -15,7 +15,7 @@ LOGO_I18N["tr"] = {
 		help: "Yardım",
 		canvas: "Tuval",
 		save: "Kaydet",
-		alert_save: "Ayarlar kaydedildi (gerekli: uzantıyı yeniden yükleyin)",
+		alert_save: "Ayarlar kaydedildi",
 		ui_language: "Arayüz dili",
 		setting: "Ayarlar",
 		log: "Günlük",

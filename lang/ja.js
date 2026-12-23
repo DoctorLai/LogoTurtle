@@ -15,7 +15,7 @@ LOGO_I18N["ja"] = {
 		help: "ヘルプ",
 		canvas: "キャンバス",
 		save: "保存",
-		alert_save: "設定を保存しました（拡張機能の再読み込みが必要です）",
+		alert_save: "設定を保存しました",
 		ui_language: "表示言語",
 		setting: "設定",
 		log: "ログ",

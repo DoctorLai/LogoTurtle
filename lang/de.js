@@ -15,7 +15,7 @@ LOGO_I18N["de"] = {
 		help: "Hilfe",
 		canvas: "Leinwand",
 		save: "Speichern",
-		alert_save: "Einstellungen gespeichert (erforderlich: Erweiterung neu laden)",
+		alert_save: "Einstellungen gespeichert",
 		ui_language: "Sprache der Oberfläche",
 		setting: "Einstellungen",
 		log: "Protokoll",

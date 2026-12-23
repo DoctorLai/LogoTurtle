@@ -15,7 +15,7 @@ LOGO_I18N["es"] = {
 		help: "Ayuda",
 		canvas: "Lienzo",
 		save: "Guardar",
-		alert_save: "Configuración guardada (necesario: recargar la extensión)",
+		alert_save: "Configuración guardada",
 		ui_language: "Idioma de la interfaz",
 		setting: "Configuración",
 		log: "Registro",

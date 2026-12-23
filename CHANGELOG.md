@@ -5,7 +5,7 @@ All notable changes to this project are documented here. This project adheres to
 
 ## [1.3.1]
 
-This release fixes `FOR` and `GOTO`, and makes the download smaller.
+This release fixes `FOR`, `GOTO` and `DOT`, and makes the download smaller.
 
 ### Added
 
@@ -24,7 +24,21 @@ This release fixes `FOR` and `GOTO`, and makes the download smaller.
 
 - `FOR` can count down, as in `for [i 5 1 -1]`. A step of zero or a fraction
   below one is now an error. It used to freeze the popup.
-- `GOTO` finds labels that contain capital letters.
+- `GOTO` can jump out of a block, as in `if :i>9 [goto @end]`. Such a jump was
+  ignored, or froze the page inside a `WHILE`.
+- `GOTO` finds every label in a program, a procedure or a `FOR` loop, also with
+  capital letters, and forgets the labels of the last program.
+- A `GOTO` loop can have more than 1,024 rounds. An endless one stops with an
+  error after 50,000 jumps. It used to freeze the page if it was not in a block.
+- `DOT` and `DOTXY` use the colour of the pen. They used the last fill colour,
+  so a dot was invisible after `SCREEN`.
+- The status line shows errors as text, not as HTML. A pasted program could make
+  the extension load an image from another site.
+- The error for a missing `END` names the procedure, not `[object Object]`.
+- The message after saving no longer asks to reload the extension, which is not
+  needed.
+- The `GOTO` example in the Help tab lost the indentation of its first line when
+  it was copied, and its `REPEAT` line was invalid.
 
 ## [1.3.0]
 

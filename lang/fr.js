@@ -15,7 +15,7 @@ LOGO_I18N["fr"] = {
 		help: "Aide",
 		canvas: "Toile",
 		save: "Enregistrer",
-		alert_save: "Paramètres enregistrés (obligatoire : recharger l'extension)",
+		alert_save: "Paramètres enregistrés",
 		ui_language: "Langue de l'interface",
 		setting: "Paramètres",
 		log: "Journal",

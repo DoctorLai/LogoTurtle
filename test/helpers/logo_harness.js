@@ -64,7 +64,7 @@ function createMockConsole() {
 }
 
 const mockStatus = {
-	html() {
+	text() {
 		return this;
 	},
 };

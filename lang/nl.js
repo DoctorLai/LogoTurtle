@@ -15,7 +15,7 @@ LOGO_I18N["nl"] = {
 		help: "Help",
 		canvas: "Canvas",
 		save: "Opslaan",
-		alert_save: "Instellingen opgeslagen (vereist: extensie opnieuw laden)",
+		alert_save: "Instellingen opgeslagen",
 		ui_language: "Interfacetaal",
 		setting: "Instellingen",
 		log: "Logboek",
