@@ -1,6 +1,6 @@
 "use strict";
 
-// LogoCanvas needs a browser, so give it just enough of one to test resizing.
+// LogoCanvas needs a browser, so give it just enough of one for these tests.
 
 const fs = require("fs");
 const path = require("path");
@@ -33,6 +33,18 @@ function createLogoCanvas() {
 	vm.runInNewContext(source + "\nglobalThis.LogoCanvas = LogoCanvas;", sandbox);
 	return { logo: new sandbox.LogoCanvas(canvas, turtle), canvas, ctx, turtle };
 }
+
+describe("LogoCanvas - drawing", function () {
+	it("draws a dot in the pen colour, not in the last fill colour", function () {
+		const { logo, ctx } = createLogoCanvas();
+		const filled = [];
+		Object.assign(ctx, { beginPath() {}, stroke() {}, fillRect: () => filled.push(ctx.fillStyle) });
+		logo.setLineColor("red");
+		logo.setScreenColor("blue");
+		logo.dot();
+		expect(filled).to.deep.equal(["blue", "red"]);
+	});
+});
 
 describe("LogoCanvas - resize", function () {
 	it("keeps the drawing and the turtle centred", function () {

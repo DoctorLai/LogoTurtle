@@ -257,6 +257,7 @@ class LogoCanvas {
 	// draw a dot at (x, y)
 	dotxy(x, y) {
 		this.ctx.beginPath();
+		this.ctx.fillStyle = this.lineColor;
 		this.ctx.fillRect(x + this.cx, y + this.cy, this.lineWidth, this.lineWidth);
 		this.ctx.stroke();
 	}
