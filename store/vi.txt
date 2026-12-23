@@ -1,0 +1,56 @@
+🐢 Logo Turtle Graphics — Học lập trình bằng cách vẽ!
+
+Biến lập trình thành trò chơi! LogoTurtle mang ngôn ngữ lập trình LOGO kinh điển (đồ họa rùa) đến ngay trình duyệt của bạn. Gõ vài lệnh đơn giản, nhấn Ctrl+Enter và xem chú rùa thân thiện vẽ hình xoắn ốc, ngôi sao, fractal và nhiều hình khác. Đây là bước đầu tiên thú vị và thực tế để làm quen với lập trình dành cho trẻ em, học sinh, phụ huynh và giáo viên.
+
+✨ VÌ SAO BẠN SẼ THÍCH
+• Kết quả tức thì — viết mã và thấy rùa vẽ ngay trên khung vẽ.
+• Thân thiện với người mới — bắt đầu với “FD 100 RT 90” rồi tiến tới vòng lặp, điều kiện và đệ quy.
+• Mạnh mẽ mà đơn giản — trình thông dịch thực thụ với biến, phép toán và thủ tục của riêng bạn.
+• Ví dụ có sẵn — sao chép các hình vẽ làm sẵn (bàn cờ vua, ngôi sao fractal, hình xoắn ốc) và thử chỉnh sửa.
+• Rộng chỗ để vẽ — mở trong một thẻ trình duyệt và khung vẽ sẽ lấp đầy cửa sổ.
+• Lưu bài làm của bạn — chương trình được tự động ghi nhớ giữa các phiên.
+• Xuất tác phẩm — lưu hình vẽ của bạn dưới dạng PNG.
+• 25 ngôn ngữ — dùng giao diện bằng ngôn ngữ của bạn.
+
+🎨 BẠN CÓ THỂ LÀM GÌ
+• Di chuyển: FD/FORWARD, BK/BACKWARD, RT/RIGHT, LT/LEFT, HOME, SETXY, SETH
+• Bút và màu: PU/PD, PENERASE, COLOR, WIDTH, màu RGB
+• Hình dạng: CIRCLE, ARC, SQUARE, RECT, DOT
+• Vòng lặp và logic: REPEAT, WHILE, DO, FOR, IF/ELSE, STOP, GOTO
+• Biến và phép toán: MAKE, INC, DEC, cùng các biểu thức như :n+5, 360/:corner, parseInt(:random*3)
+• Lệnh của riêng bạn: định nghĩa thủ tục bằng TO … END — hỗ trợ cả đệ quy!
+• Biến đặc biệt: :random, :repcount, :turtlex, :turtley, :turtleangle
+
+👨‍👩‍👧‍👦 PHÙ HỢP VỚI
+• Trẻ em mới bắt đầu học lập trình
+• Phụ huynh và giáo viên dạy tư duy máy tính
+• Người yêu thích nghệ thuật tạo sinh và fractal
+• Bất kỳ ai muốn tìm lại niềm vui với LOGO
+
+🔒 RIÊNG TƯ VÀ AN TOÀN NGAY TỪ THIẾT KẾ
+• Không tài khoản, không quảng cáo, không theo dõi, không phân tích dữ liệu.
+• KHÔNG thu thập dữ liệu cá nhân — chương trình của bạn chỉ nằm trên thiết bị của bạn và trong tính năng đồng bộ hóa Chrome của riêng bạn.
+• Xây dựng trên Manifest V3 với chính sách bảo mật nghiêm ngặt (không có mã từ xa).
+• Miễn phí 100% và mã nguồn mở (MIT).
+
+🚀 DÙNG THỬ NGAY
+Mở tiện ích và gõ:
+   repeat 100 [fd :repcount*3 rt 90]
+…sau đó nhấn Ctrl+Enter và xem điều kỳ diệu!
+
+Dạy con bạn lập trình một cách thú vị — cài đặt Logo Turtle Graphics và bắt đầu vẽ bằng mã ngay hôm nay!
+
+⭐ Mã nguồn mở, hoan nghênh đóng góp: https://github.com/DoctorLai/LogoTurtle
+Hướng dẫn (tiếng Anh): https://doctorlai.github.io/LogoTurtle/
+Phiên bản trực tuyến: https://steakovercooked.com/Software.Logo
+
+Ủng hộ việc phát triển tiện ích này:
+    https://buymeacoffee.com/y0btg5r
+    https://www.paypal.me/doctorlai/5
+    Bitcoin (Min 0.0001 BTC): 13Tosue7oQZfFhfefsowh5A34mUHtnpS7n
+    Ethereum (ETH or USDT): 0xa80a14E014C3a10ef50aa5Cd3FE22393181b1749
+    TRON (TRX, USDD, USDC or USDT): TL3SEY2dn4VfvMhvvygwY2MbpNv9JB5nte
+    BTS (Bitshares): doctorlai-uk
+    STEEM: @justyy
+    HIVE: @justyy
+    Solana: ZBj3WyfEeDagZFBS43uNcxoXq7qeJFheeDpjkMMFX6Q

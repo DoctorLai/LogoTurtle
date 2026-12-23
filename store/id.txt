@@ -1,0 +1,56 @@
+🐢 Logo Turtle Graphics — Belajar Coding dengan Menggambar!
+
+Ubah pemrograman menjadi permainan! LogoTurtle menghadirkan bahasa pemrograman klasik LOGO (grafik kura-kura) langsung ke browser Anda. Ketik beberapa perintah sederhana, tekan Ctrl+Enter, dan lihat kura-kura yang ramah menggambar spiral, bintang, fraktal, dan lainnya. Ini adalah langkah pertama yang menyenangkan dan praktis ke dunia coding untuk anak-anak, pelajar, orang tua, dan guru.
+
+✨ MENGAPA ANDA AKAN MENYUKAINYA
+• Hasil instan — tulis kode dan lihat kura-kura langsung menggambar di kanvas.
+• Ramah pemula — mulai dengan “FD 100 RT 90” lalu lanjutkan ke perulangan, kondisi, dan rekursi.
+• Andal namun sederhana — interpreter sungguhan dengan variabel, matematika, dan prosedur buatan Anda sendiri.
+• Contoh bawaan — salin gambar siap pakai (papan catur, bintang fraktal, spiral) lalu utak-atik.
+• Ruang untuk menggambar — buka di tab browser dan kanvas akan memenuhi jendela.
+• Menyimpan pekerjaan Anda — program Anda diingat secara otomatis antar sesi.
+• Ekspor karya Anda — simpan gambar Anda sebagai PNG.
+• 25 bahasa — gunakan antarmuka dalam bahasa Anda sendiri.
+
+🎨 YANG DAPAT ANDA LAKUKAN
+• Gerak: FD/FORWARD, BK/BACKWARD, RT/RIGHT, LT/LEFT, HOME, SETXY, SETH
+• Pena & warna: PU/PD, PENERASE, COLOR, WIDTH, warna RGB
+• Bentuk: CIRCLE, ARC, SQUARE, RECT, DOT
+• Perulangan & logika: REPEAT, WHILE, DO, FOR, IF/ELSE, STOP, GOTO
+• Variabel & matematika: MAKE, INC, DEC, serta ekspresi seperti :n+5, 360/:corner, parseInt(:random*3)
+• Perintah Anda sendiri: buat prosedur dengan TO … END — termasuk rekursi!
+• Variabel khusus: :random, :repcount, :turtlex, :turtley, :turtleangle
+
+👨‍👩‍👧‍👦 COCOK UNTUK
+• Anak-anak yang baru mulai belajar pemrograman
+• Orang tua dan guru yang mengenalkan pemikiran komputasional
+• Penghobi yang menyukai seni generatif dan fraktal
+• Siapa pun yang ingin menemukan kembali keasyikan LOGO
+
+🔒 PRIVAT & AMAN SEJAK AWAL
+• Tanpa akun, tanpa iklan, tanpa pelacakan, tanpa analitik.
+• TIDAK mengumpulkan data pribadi apa pun — program Anda tetap berada di perangkat Anda dan di sinkronisasi Chrome Anda sendiri.
+• Dibangun di atas Manifest V3 dengan kebijakan keamanan yang ketat (tanpa kode jarak jauh).
+• 100% gratis dan sumber terbuka (MIT).
+
+🚀 COBA SEKARANG
+Buka ekstensi dan ketik:
+   repeat 100 [fd :repcount*3 rt 90]
+…lalu tekan Ctrl+Enter dan saksikan keajaibannya!
+
+Ajari anak Anda pemrograman dengan cara yang menyenangkan — instal Logo Turtle Graphics dan mulai menggambar dengan kode hari ini!
+
+⭐ Sumber terbuka, kontribusi dipersilakan: https://github.com/DoctorLai/LogoTurtle
+Tutorial (dalam bahasa Inggris): https://doctorlai.github.io/LogoTurtle/
+Versi online: https://steakovercooked.com/Software.Logo
+
+Dukung pengembangan ekstensi ini:
+    https://buymeacoffee.com/y0btg5r
+    https://www.paypal.me/doctorlai/5
+    Bitcoin (Min 0.0001 BTC): 13Tosue7oQZfFhfefsowh5A34mUHtnpS7n
+    Ethereum (ETH or USDT): 0xa80a14E014C3a10ef50aa5Cd3FE22393181b1749
+    TRON (TRX, USDD, USDC or USDT): TL3SEY2dn4VfvMhvvygwY2MbpNv9JB5nte
+    BTS (Bitshares): doctorlai-uk
+    STEEM: @justyy
+    HIVE: @justyy
+    Solana: ZBj3WyfEeDagZFBS43uNcxoXq7qeJFheeDpjkMMFX6Q

@@ -1,0 +1,56 @@
+🐢 Logo Turtle Graphics — お絵描きでプログラミングを学ぼう！
+
+プログラミングを遊びに変えましょう！LogoTurtle は、定番のプログラミング言語 LOGO（タートルグラフィックス）をブラウザで使えるようにします。簡単なコマンドを入力して Ctrl+Enter を押すと、かわいいカメがらせん、星、フラクタルなどを描きます。子ども、学生、保護者、先生にぴったりの、楽しく実践的なプログラミングの第一歩です。
+
+✨ おすすめの理由
+• すぐに結果が見える — コードを書くと、カメがすぐにキャンバスに描きます。
+• 初心者にやさしい — “FD 100 RT 90” から始めて、ループ、条件分岐、再帰へと進めます。
+• シンプルなのに高機能 — 変数、計算、自作の手続きが使える本格的なインタープリターです。
+• サンプル付き — 用意された作品（チェス盤、フラクタルの星、らせん）をコピーして、自由に試せます。
+• 広々と描ける — ブラウザのタブで開くと、キャンバスがウィンドウいっぱいに広がります。
+• 作品を保存 — プログラムは自動的に保存され、次回も続きから始められます。
+• 作品を書き出し — 描いた絵を PNG として保存できます。
+• 25 言語に対応 — 自分の言語で画面を使えます。
+
+🎨 できること
+• 移動：FD/FORWARD, BK/BACKWARD, RT/RIGHT, LT/LEFT, HOME, SETXY, SETH
+• ペンと色：PU/PD, PENERASE, COLOR, WIDTH, RGB カラー
+• 図形：CIRCLE, ARC, SQUARE, RECT, DOT
+• ループと論理：REPEAT, WHILE, DO, FOR, IF/ELSE, STOP, GOTO
+• 変数と計算：MAKE, INC, DEC のほか、:n+5, 360/:corner, parseInt(:random*3) のような式
+• 自分だけのコマンド：TO … END で手続きを定義 — 再帰も使えます！
+• 特別な変数：:random, :repcount, :turtlex, :turtley, :turtleangle
+
+👨‍👩‍👧‍👦 こんな方に
+• プログラミングを始めたばかりの子ども
+• 計算論的思考を教える保護者や先生
+• ジェネラティブアートやフラクタルが好きな方
+• LOGO の楽しさをもう一度味わいたい方
+
+🔒 プライバシーと安全性を重視した設計
+• アカウント不要、広告なし、トラッキングなし、アクセス解析なし。
+• 個人データは一切収集しません — プログラムはお使いの端末と、ご自身の Chrome 同期にだけ保存されます。
+• 厳格なセキュリティポリシーを備えた Manifest V3 に対応（リモートコードなし）。
+• 完全無料のオープンソース（MIT）。
+
+🚀 今すぐ試そう
+拡張機能を開いて、次のように入力します：
+   repeat 100 [fd :repcount*3 rt 90]
+…そして Ctrl+Enter を押すと、魔法のような絵が現れます！
+
+楽しみながらお子さまにプログラミングを教えましょう — Logo Turtle Graphics をインストールして、今日からコードで描き始めましょう！
+
+⭐ オープンソース（貢献を歓迎します）：https://github.com/DoctorLai/LogoTurtle
+チュートリアル（英語）：https://doctorlai.github.io/LogoTurtle/
+オンライン版：https://steakovercooked.com/Software.Logo
+
+この拡張機能の開発を支援する：
+    https://buymeacoffee.com/y0btg5r
+    https://www.paypal.me/doctorlai/5
+    Bitcoin (Min 0.0001 BTC): 13Tosue7oQZfFhfefsowh5A34mUHtnpS7n
+    Ethereum (ETH or USDT): 0xa80a14E014C3a10ef50aa5Cd3FE22393181b1749
+    TRON (TRX, USDD, USDC or USDT): TL3SEY2dn4VfvMhvvygwY2MbpNv9JB5nte
+    BTS (Bitshares): doctorlai-uk
+    STEEM: @justyy
+    HIVE: @justyy
+    Solana: ZBj3WyfEeDagZFBS43uNcxoXq7qeJFheeDpjkMMFX6Q

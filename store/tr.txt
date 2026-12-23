@@ -1,0 +1,56 @@
+🐢 Logo Turtle Graphics — Çizerek Kodlamayı Öğrenin!
+
+Programlamayı oyuna dönüştürün! LogoTurtle, klasik LOGO programlama dilini (kaplumbağa grafikleri) doğrudan tarayıcınıza getirir. Birkaç basit komut yazın, Ctrl+Enter tuşlarına basın ve sevimli bir kaplumbağanın sarmallar, yıldızlar, fraktallar ve daha fazlasını çizmesini izleyin. Çocuklar, öğrenciler, ebeveynler ve öğretmenler için kodlamaya eğlenceli ve uygulamalı bir ilk adımdır.
+
+✨ NEDEN SEVECEKSİNİZ
+• Anında sonuç — kodu yazın ve kaplumbağanın tuvalde hemen çizdiğini görün.
+• Yeni başlayanlara uygun — “FD 100 RT 90” ile başlayın, döngülere, koşullara ve özyinelemeye ilerleyin.
+• Güçlü ama basit — değişkenleri, matematiği ve kendi prosedürlerinizi destekleyen gerçek bir yorumlayıcı.
+• Yerleşik örnekler — hazır çizimleri (satranç tahtası, fraktal yıldızlar, sarmallar) kopyalayın ve üzerinde oynayın.
+• Çizim için geniş alan — bir tarayıcı sekmesinde açın, tuval pencereyi doldursun.
+• Çalışmanızı kaydeder — programınız oturumlar arasında otomatik olarak hatırlanır.
+• Eserlerinizi dışa aktarın — çiziminizi PNG olarak kaydedin.
+• 25 dil — arayüzü kendi dilinizde kullanın.
+
+🎨 NELER YAPABİLİRSİNİZ
+• Hareket: FD/FORWARD, BK/BACKWARD, RT/RIGHT, LT/LEFT, HOME, SETXY, SETH
+• Kalem ve renk: PU/PD, PENERASE, COLOR, WIDTH, RGB renkleri
+• Şekiller: CIRCLE, ARC, SQUARE, RECT, DOT
+• Döngüler ve mantık: REPEAT, WHILE, DO, FOR, IF/ELSE, STOP, GOTO
+• Değişkenler ve matematik: MAKE, INC, DEC ve :n+5, 360/:corner, parseInt(:random*3) gibi ifadeler
+• Kendi komutlarınız: TO … END ile prosedürler tanımlayın — özyineleme dahil!
+• Özel değişkenler: :random, :repcount, :turtlex, :turtley, :turtleangle
+
+👨‍👩‍👧‍👦 KİMLER İÇİN İDEAL
+• Programlamaya ilk adımlarını atan çocuklar
+• Bilgi işlemsel düşünmeyi öğreten ebeveynler ve öğretmenler
+• Üretken sanatı ve fraktalları seven hobi meraklıları
+• LOGO'nun keyfini yeniden keşfetmek isteyen herkes
+
+🔒 TASARIMDAN İTİBAREN GİZLİ VE GÜVENLİ
+• Hesap yok, reklam yok, takip yok, analiz yok.
+• HİÇBİR kişisel veri toplamaz — programlarınız cihazınızda ve kendi Chrome senkronizasyonunuzda kalır.
+• Sıkı bir güvenlik politikasıyla Manifest V3 üzerine kuruludur (uzaktan kod yok).
+• %100 ücretsiz ve açık kaynak (MIT).
+
+🚀 HEMEN DENEYİN
+Uzantıyı açın ve şunu yazın:
+   repeat 100 [fd :repcount*3 rt 90]
+…ardından Ctrl+Enter tuşlarına basın ve sihri izleyin!
+
+Çocuklarınıza programlamayı eğlenceli bir yolla öğretin — Logo Turtle Graphics'i yükleyin ve bugün kodla çizmeye başlayın!
+
+⭐ Açık kaynak, katkılarınızı bekliyoruz: https://github.com/DoctorLai/LogoTurtle
+Eğitim (İngilizce): https://doctorlai.github.io/LogoTurtle/
+Çevrimiçi sürüm: https://steakovercooked.com/Software.Logo
+
+Bu uzantının geliştirilmesini destekleyin:
+    https://buymeacoffee.com/y0btg5r
+    https://www.paypal.me/doctorlai/5
+    Bitcoin (Min 0.0001 BTC): 13Tosue7oQZfFhfefsowh5A34mUHtnpS7n
+    Ethereum (ETH or USDT): 0xa80a14E014C3a10ef50aa5Cd3FE22393181b1749
+    TRON (TRX, USDD, USDC or USDT): TL3SEY2dn4VfvMhvvygwY2MbpNv9JB5nte
+    BTS (Bitshares): doctorlai-uk
+    STEEM: @justyy
+    HIVE: @justyy
+    Solana: ZBj3WyfEeDagZFBS43uNcxoXq7qeJFheeDpjkMMFX6Q

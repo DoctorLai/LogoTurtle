@@ -28,6 +28,7 @@ npm install
 | `test/`            | Mocha + Chai unit/integration tests                        |
 | `scripts/`         | Build tooling (Web Store zip, tutorial site, badge)        |
 | `docs/`            | Tutorial site, deployed to GitHub Pages by CI              |
+| `store/`           | Chrome Web Store description in each language              |
 
 ## NPM scripts
 
@@ -81,6 +82,14 @@ extension's canvas, so replace the matching image when you change an example.
 To turn Google AdSense on or off, or to change its client ID, edit `adsense` in
 `docs/site.json`. Keep analytics and ads out of the extension:
 [PRIVACY.md](PRIVACY.md) promises that it has none.
+
+## Updating the store description
+
+The Chrome Web Store keeps a separate description for each language in
+`_locales/`, and may delay a review when they do not match. Change every file in
+`store/` together; a test checks that they have the same lines, commands and
+links. Then paste each file into the Developer Dashboard: **Store listing**,
+choose the language, **Description**.
 
 ## Submitting changes
 

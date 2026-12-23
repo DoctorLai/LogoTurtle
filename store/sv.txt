@@ -1,0 +1,56 @@
+🐢 Logo Turtle Graphics — Lär dig koda genom att rita!
+
+Gör programmering till en lek! LogoTurtle tar det klassiska programspråket LOGO (sköldpaddsgrafik) direkt till din webbläsare. Skriv några enkla kommandon, tryck på Ctrl+Enter och se en vänlig sköldpadda rita spiraler, stjärnor, fraktaler och mycket mer. Det är ett roligt och praktiskt första steg in i kodning för barn, elever, föräldrar och lärare.
+
+✨ DÄRFÖR KOMMER DU ATT ÄLSKA DET
+• Direkta resultat — skriv kod och se sköldpaddan rita på ritytan med en gång.
+• Nybörjarvänligt — börja med “FD 100 RT 90” och gå vidare till loopar, villkor och rekursion.
+• Kraftfullt men enkelt — en riktig tolk med variabler, matematik och egna procedurer.
+• Inbyggda exempel — kopiera färdiga teckningar (schackbräde, fraktalstjärnor, spiraler) och experimentera.
+• Plats att rita — öppna det i en flik så fyller ritytan hela fönstret.
+• Sparar ditt arbete — ditt program sparas automatiskt mellan sessionerna.
+• Exportera din konst — spara teckningen som PNG.
+• 25 språk — använd gränssnittet på ditt eget språk.
+
+🎨 DET HÄR KAN DU GÖRA
+• Förflyttning: FD/FORWARD, BK/BACKWARD, RT/RIGHT, LT/LEFT, HOME, SETXY, SETH
+• Penna och färg: PU/PD, PENERASE, COLOR, WIDTH, RGB-färger
+• Former: CIRCLE, ARC, SQUARE, RECT, DOT
+• Loopar och logik: REPEAT, WHILE, DO, FOR, IF/ELSE, STOP, GOTO
+• Variabler och matematik: MAKE, INC, DEC samt uttryck som :n+5, 360/:corner, parseInt(:random*3)
+• Egna kommandon: definiera procedurer med TO … END — även med rekursion!
+• Specialvariabler: :random, :repcount, :turtlex, :turtley, :turtleangle
+
+👨‍👩‍👧‍👦 PERFEKT FÖR
+• Barn som tar sina första steg inom programmering
+• Föräldrar och lärare som lär ut datalogiskt tänkande
+• Hobbyanvändare som älskar generativ konst och fraktaler
+• Alla som vill återupptäcka glädjen med LOGO
+
+🔒 PRIVAT OCH SÄKERT FRÅN GRUNDEN
+• Inga konton, inga annonser, ingen spårning, ingen analys.
+• Samlar INTE in några personuppgifter — dina program stannar på din enhet och i din egen Chrome-synkronisering.
+• Byggt på Manifest V3 med en strikt säkerhetspolicy (ingen fjärrkod).
+• 100 % gratis och öppen källkod (MIT).
+
+🚀 PROVA NU
+Öppna tillägget och skriv:
+   repeat 100 [fd :repcount*3 rt 90]
+…tryck sedan på Ctrl+Enter och se magin hända!
+
+Lär dina barn programmera på ett roligt sätt — installera Logo Turtle Graphics och börja rita med kod redan i dag!
+
+⭐ Öppen källkod, bidrag är välkomna: https://github.com/DoctorLai/LogoTurtle
+Handledning (på engelska): https://doctorlai.github.io/LogoTurtle/
+Onlineversion: https://steakovercooked.com/Software.Logo
+
+Stöd utvecklingen av det här tillägget:
+    https://buymeacoffee.com/y0btg5r
+    https://www.paypal.me/doctorlai/5
+    Bitcoin (Min 0.0001 BTC): 13Tosue7oQZfFhfefsowh5A34mUHtnpS7n
+    Ethereum (ETH or USDT): 0xa80a14E014C3a10ef50aa5Cd3FE22393181b1749
+    TRON (TRX, USDD, USDC or USDT): TL3SEY2dn4VfvMhvvygwY2MbpNv9JB5nte
+    BTS (Bitshares): doctorlai-uk
+    STEEM: @justyy
+    HIVE: @justyy
+    Solana: ZBj3WyfEeDagZFBS43uNcxoXq7qeJFheeDpjkMMFX6Q

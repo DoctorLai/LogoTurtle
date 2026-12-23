@@ -1,0 +1,56 @@
+🐢 Logo Turtle Graphics — 畫著畫著就學會寫程式！
+
+把寫程式變成遊戲！LogoTurtle 把經典的 LOGO 程式語言（海龜繪圖）帶進您的瀏覽器。輸入幾個簡單的指令，按下 Ctrl+Enter，就能看到可愛的小海龜畫出螺旋、星星、碎形等圖案。對孩子、學生、家長和老師來說，這是有趣又能動手實作的程式設計第一步。
+
+✨ 您會喜歡它的理由
+• 立即看到結果 — 寫下程式碼，海龜馬上在畫布上作畫。
+• 適合初學者 — 從 “FD 100 RT 90” 開始，逐步學習迴圈、條件和遞迴。
+• 強大而簡單 — 真正的直譯器，支援變數、數學運算和自訂程序。
+• 內建範例 — 複製現成的作品（西洋棋盤、碎形星星、螺旋），隨意修改。
+• 更大的畫布 — 在瀏覽器分頁中開啟，畫布會填滿整個視窗。
+• 儲存您的作品 — 程式會自動儲存，下次開啟仍然保留。
+• 匯出作品 — 把圖畫儲存為 PNG。
+• 25 種語言 — 用您自己的語言使用介面。
+
+🎨 您可以做什麼
+• 移動：FD/FORWARD, BK/BACKWARD, RT/RIGHT, LT/LEFT, HOME, SETXY, SETH
+• 畫筆和顏色：PU/PD, PENERASE, COLOR, WIDTH, RGB 顏色
+• 圖形：CIRCLE, ARC, SQUARE, RECT, DOT
+• 迴圈和邏輯：REPEAT, WHILE, DO, FOR, IF/ELSE, STOP, GOTO
+• 變數和數學：MAKE, INC, DEC，以及 :n+5, 360/:corner, parseInt(:random*3) 這樣的運算式
+• 自訂指令：用 TO … END 定義程序 — 還支援遞迴！
+• 特殊變數：:random, :repcount, :turtlex, :turtley, :turtleangle
+
+👨‍👩‍👧‍👦 適合對象
+• 剛開始學習程式設計的孩子
+• 教導運算思維的家長和老師
+• 喜歡生成藝術和碎形的愛好者
+• 想重溫 LOGO 樂趣的每一個人
+
+🔒 重視隱私與安全
+• 無需帳號，沒有廣告，沒有追蹤，沒有統計分析。
+• 不收集任何個人資料 — 您的程式只保存在您的裝置和您自己的 Chrome 同步中。
+• 以 Manifest V3 為基礎，採用嚴格的安全政策（沒有遠端程式碼）。
+• 100% 免費開源（MIT）。
+
+🚀 馬上試試
+開啟擴充功能並輸入：
+   repeat 100 [fd :repcount*3 rt 90]
+…然後按下 Ctrl+Enter，見證神奇的效果！
+
+用有趣的方式教孩子寫程式 — 安裝 Logo Turtle Graphics，今天就開始用程式碼畫畫！
+
+⭐ 開放原始碼專案，歡迎貢獻：https://github.com/DoctorLai/LogoTurtle
+教學（英文）：https://doctorlai.github.io/LogoTurtle/
+線上版本：https://steakovercooked.com/Software.Logo
+
+支持這個擴充功能的開發：
+    https://buymeacoffee.com/y0btg5r
+    https://www.paypal.me/doctorlai/5
+    Bitcoin (Min 0.0001 BTC): 13Tosue7oQZfFhfefsowh5A34mUHtnpS7n
+    Ethereum (ETH or USDT): 0xa80a14E014C3a10ef50aa5Cd3FE22393181b1749
+    TRON (TRX, USDD, USDC or USDT): TL3SEY2dn4VfvMhvvygwY2MbpNv9JB5nte
+    BTS (Bitshares): doctorlai-uk
+    STEEM: @justyy
+    HIVE: @justyy
+    Solana: ZBj3WyfEeDagZFBS43uNcxoXq7qeJFheeDpjkMMFX6Q

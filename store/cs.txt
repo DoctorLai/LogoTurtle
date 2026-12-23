@@ -1,0 +1,56 @@
+🐢 Logo Turtle Graphics — Naučte se programovat kreslením!
+
+Proměňte programování ve hru! LogoTurtle přináší klasický programovací jazyk LOGO (želví grafiku) přímo do vašeho prohlížeče. Napište pár jednoduchých příkazů, stiskněte Ctrl+Enter a sledujte, jak přátelská želva kreslí spirály, hvězdy, fraktály a další. Je to zábavný a praktický první krok do programování pro děti, studenty, rodiče i učitele.
+
+✨ PROČ SI HO OBLÍBÍTE
+• Okamžité výsledky — napište kód a želva hned kreslí na plátno.
+• Vhodné pro začátečníky — začněte s “FD 100 RT 90” a postupte k cyklům, podmínkám a rekurzi.
+• Výkonné, a přesto jednoduché — skutečný interpret s proměnnými, matematikou a vlastními procedurami.
+• Vestavěné příklady — zkopírujte si hotové kresby (šachovnice, fraktální hvězdy, spirály) a upravujte je.
+• Více místa na kreslení — otevřete rozšíření na kartě prohlížeče a plátno vyplní celé okno.
+• Ukládá vaši práci — program se mezi relacemi automaticky zapamatuje.
+• Export kreseb — uložte si kresbu jako PNG.
+• 25 jazyků — používejte rozhraní ve svém jazyce.
+
+🎨 CO MŮŽETE DĚLAT
+• Pohyb: FD/FORWARD, BK/BACKWARD, RT/RIGHT, LT/LEFT, HOME, SETXY, SETH
+• Pero a barva: PU/PD, PENERASE, COLOR, WIDTH, barvy RGB
+• Tvary: CIRCLE, ARC, SQUARE, RECT, DOT
+• Cykly a logika: REPEAT, WHILE, DO, FOR, IF/ELSE, STOP, GOTO
+• Proměnné a matematika: MAKE, INC, DEC a výrazy jako :n+5, 360/:corner, parseInt(:random*3)
+• Vlastní příkazy: definujte procedury pomocí TO … END — včetně rekurze!
+• Speciální proměnné: :random, :repcount, :turtlex, :turtley, :turtleangle
+
+👨‍👩‍👧‍👦 IDEÁLNÍ PRO
+• Děti, které s programováním začínají
+• Rodiče a učitele, kteří učí informatickému myšlení
+• Nadšence do generativního umění a fraktálů
+• Každého, kdo chce znovu objevit radost z jazyka LOGO
+
+🔒 SOUKROMÉ A BEZPEČNÉ UŽ Z PRINCIPU
+• Žádné účty, žádné reklamy, žádné sledování, žádná analytika.
+• Neshromažďuje ŽÁDNÉ osobní údaje — vaše programy zůstávají ve vašem zařízení a ve vaší synchronizaci Chrome.
+• Postaveno na Manifest V3 s přísnými bezpečnostními zásadami (žádný vzdálený kód).
+• 100% zdarma a open source (MIT).
+
+🚀 VYZKOUŠEJTE TO HNED
+Otevřete rozšíření a napište:
+   repeat 100 [fd :repcount*3 rt 90]
+…pak stiskněte Ctrl+Enter a sledujte to kouzlo!
+
+Učte své děti programovat zábavnou formou — nainstalujte si Logo Turtle Graphics a začněte ještě dnes kreslit kódem!
+
+⭐ Open source, příspěvky jsou vítány: https://github.com/DoctorLai/LogoTurtle
+Návod (v angličtině): https://doctorlai.github.io/LogoTurtle/
+Online verze: https://steakovercooked.com/Software.Logo
+
+Podpořte vývoj tohoto rozšíření:
+    https://buymeacoffee.com/y0btg5r
+    https://www.paypal.me/doctorlai/5
+    Bitcoin (Min 0.0001 BTC): 13Tosue7oQZfFhfefsowh5A34mUHtnpS7n
+    Ethereum (ETH or USDT): 0xa80a14E014C3a10ef50aa5Cd3FE22393181b1749
+    TRON (TRX, USDD, USDC or USDT): TL3SEY2dn4VfvMhvvygwY2MbpNv9JB5nte
+    BTS (Bitshares): doctorlai-uk
+    STEEM: @justyy
+    HIVE: @justyy
+    Solana: ZBj3WyfEeDagZFBS43uNcxoXq7qeJFheeDpjkMMFX6Q

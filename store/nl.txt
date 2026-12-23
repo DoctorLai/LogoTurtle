@@ -1,0 +1,56 @@
+🐢 Logo Turtle Graphics — Leer programmeren door te tekenen!
+
+Maak van programmeren een spel! LogoTurtle brengt de klassieke programmeertaal LOGO (turtle graphics) rechtstreeks naar je browser. Typ een paar eenvoudige opdrachten, druk op Ctrl+Enter en kijk hoe een vriendelijke schildpad spiralen, sterren, fractals en meer tekent. Het is een leuke, praktische eerste stap in het programmeren voor kinderen, leerlingen, ouders en leraren.
+
+✨ WAAROM JE HET GEWELDIG VINDT
+• Direct resultaat — schrijf code en zie de schildpad meteen op het canvas tekenen.
+• Geschikt voor beginners — begin met “FD 100 RT 90” en groei door naar lussen, voorwaarden en recursie.
+• Krachtig maar eenvoudig — een echte interpreter met variabelen, wiskunde en je eigen procedures.
+• Ingebouwde voorbeelden — kopieer kant-en-klare tekeningen (schaakbord, fractale sterren, spiralen) en experimenteer ermee.
+• Ruimte om te tekenen — open het in een browsertabblad en het canvas vult het hele venster.
+• Bewaart je werk — je programma wordt automatisch onthouden tussen sessies.
+• Exporteer je kunst — sla je tekening op als PNG.
+• 25 talen — gebruik de interface in je eigen taal.
+
+🎨 WAT JE KUNT DOEN
+• Bewegen: FD/FORWARD, BK/BACKWARD, RT/RIGHT, LT/LEFT, HOME, SETXY, SETH
+• Pen en kleur: PU/PD, PENERASE, COLOR, WIDTH, RGB-kleuren
+• Vormen: CIRCLE, ARC, SQUARE, RECT, DOT
+• Lussen en logica: REPEAT, WHILE, DO, FOR, IF/ELSE, STOP, GOTO
+• Variabelen en wiskunde: MAKE, INC, DEC, plus expressies zoals :n+5, 360/:corner, parseInt(:random*3)
+• Je eigen opdrachten: definieer procedures met TO … END — inclusief recursie!
+• Speciale variabelen: :random, :repcount, :turtlex, :turtley, :turtleangle
+
+👨‍👩‍👧‍👦 PERFECT VOOR
+• Kinderen die hun eerste stappen in het programmeren zetten
+• Ouders en leraren die computationeel denken introduceren
+• Hobbyisten die van generatieve kunst en fractals houden
+• Iedereen die het plezier van LOGO herontdekt
+
+🔒 PRIVÉ EN VEILIG VAN OPZET
+• Geen accounts, geen advertenties, geen tracking, geen analyses.
+• Verzamelt GEEN persoonsgegevens — je programma's blijven op je apparaat en in je eigen Chrome-synchronisatie.
+• Gebouwd op Manifest V3 met een streng beveiligingsbeleid (geen externe code).
+• 100% gratis en open source (MIT).
+
+🚀 PROBEER HET NU
+Open de extensie en typ:
+   repeat 100 [fd :repcount*3 rt 90]
+…druk daarna op Ctrl+Enter en zie de magie gebeuren!
+
+Leer je kinderen op een leuke manier programmeren — installeer Logo Turtle Graphics en begin vandaag nog met tekenen in code!
+
+⭐ Open source, bijdragen zijn welkom: https://github.com/DoctorLai/LogoTurtle
+Handleiding (in het Engels): https://doctorlai.github.io/LogoTurtle/
+Onlineversie: https://steakovercooked.com/Software.Logo
+
+Steun de ontwikkeling van deze extensie:
+    https://buymeacoffee.com/y0btg5r
+    https://www.paypal.me/doctorlai/5
+    Bitcoin (Min 0.0001 BTC): 13Tosue7oQZfFhfefsowh5A34mUHtnpS7n
+    Ethereum (ETH or USDT): 0xa80a14E014C3a10ef50aa5Cd3FE22393181b1749
+    TRON (TRX, USDD, USDC or USDT): TL3SEY2dn4VfvMhvvygwY2MbpNv9JB5nte
+    BTS (Bitshares): doctorlai-uk
+    STEEM: @justyy
+    HIVE: @justyy
+    Solana: ZBj3WyfEeDagZFBS43uNcxoXq7qeJFheeDpjkMMFX6Q

@@ -1,0 +1,56 @@
+🐢 Logo Turtle Graphics — 画着画着就学会编程！
+
+把编程变成游戏！LogoTurtle 把经典的 LOGO 编程语言（海龟作图）带进您的浏览器。输入几条简单的命令，按下 Ctrl+Enter，就能看到可爱的小海龟画出螺旋、星星、分形等图案。对孩子、学生、家长和老师来说，这是有趣又能动手实践的编程第一步。
+
+✨ 您会喜欢它的理由
+• 立即看到结果 — 写下代码，海龟马上在画布上作画。
+• 适合初学者 — 从 “FD 100 RT 90” 开始，逐步学习循环、条件和递归。
+• 强大而简单 — 真正的解释器，支持变量、数学运算和自定义过程。
+• 内置示例 — 复制现成的作品（国际象棋棋盘、分形星星、螺旋），随意修改。
+• 更大的画布 — 在浏览器标签页中打开，画布会铺满整个窗口。
+• 保存您的作品 — 程序会自动保存，下次打开还在。
+• 导出作品 — 把图画保存为 PNG。
+• 25 种语言 — 用您自己的语言使用界面。
+
+🎨 您可以做什么
+• 移动：FD/FORWARD, BK/BACKWARD, RT/RIGHT, LT/LEFT, HOME, SETXY, SETH
+• 画笔和颜色：PU/PD, PENERASE, COLOR, WIDTH, RGB 颜色
+• 图形：CIRCLE, ARC, SQUARE, RECT, DOT
+• 循环和逻辑：REPEAT, WHILE, DO, FOR, IF/ELSE, STOP, GOTO
+• 变量和数学：MAKE, INC, DEC，以及 :n+5, 360/:corner, parseInt(:random*3) 这样的表达式
+• 自定义命令：用 TO … END 定义过程 — 还支持递归！
+• 特殊变量：:random, :repcount, :turtlex, :turtley, :turtleangle
+
+👨‍👩‍👧‍👦 适合人群
+• 刚开始学习编程的孩子
+• 讲授计算思维的家长和老师
+• 喜欢生成艺术和分形的爱好者
+• 想重温 LOGO 乐趣的每一个人
+
+🔒 注重隐私与安全
+• 无需账号，没有广告，没有跟踪，没有统计分析。
+• 不收集任何个人数据 — 您的程序只保存在您的设备和您自己的 Chrome 同步中。
+• 基于 Manifest V3，采用严格的安全策略（没有远程代码）。
+• 100% 免费开源（MIT）。
+
+🚀 马上试试
+打开扩展程序并输入：
+   repeat 100 [fd :repcount*3 rt 90]
+…然后按下 Ctrl+Enter，见证神奇的效果！
+
+用有趣的方式教孩子编程 — 安装 Logo Turtle Graphics，今天就开始用代码画画！
+
+⭐ 开源项目，欢迎贡献：https://github.com/DoctorLai/LogoTurtle
+教程（英文）：https://doctorlai.github.io/LogoTurtle/
+在线版本：https://steakovercooked.com/Software.Logo
+
+支持这个扩展程序的开发：
+    https://buymeacoffee.com/y0btg5r
+    https://www.paypal.me/doctorlai/5
+    Bitcoin (Min 0.0001 BTC): 13Tosue7oQZfFhfefsowh5A34mUHtnpS7n
+    Ethereum (ETH or USDT): 0xa80a14E014C3a10ef50aa5Cd3FE22393181b1749
+    TRON (TRX, USDD, USDC or USDT): TL3SEY2dn4VfvMhvvygwY2MbpNv9JB5nte
+    BTS (Bitshares): doctorlai-uk
+    STEEM: @justyy
+    HIVE: @justyy
+    Solana: ZBj3WyfEeDagZFBS43uNcxoXq7qeJFheeDpjkMMFX6Q
