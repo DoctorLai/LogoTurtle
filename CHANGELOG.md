@@ -3,14 +3,16 @@
 All notable changes to this project are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.3.0]
+
+This release adds word wrap, copy buttons and a full-tab view to the popup.
 
 ### Added
 
 - **Word wrap** option for the source box. The extension remembers the choice.
 - **Copy** button for each example in the Help tab.
-- **Open in new tab** link, which opens the extension in a full browser tab and
-  keeps the current program.
+- **Open in new tab** link, which opens the extension in a browser tab and keeps
+  the current program. In the tab, the canvas and the source box fill the window.
 
 ### Fixed
 
