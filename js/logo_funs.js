@@ -1,5 +1,4 @@
 "use strict";
-/* exported cumulativeOffset */
 
 // check if character is space
 const isSpace = (x) => {
@@ -132,6 +131,7 @@ if (typeof module !== "undefined" && typeof module.exports !== "undefined") {
 		isValidVarName,
 		getNextBody,
 		getNextWord,
+		cumulativeOffset,
 		parseVarName,
 		iftrue,
 	};
