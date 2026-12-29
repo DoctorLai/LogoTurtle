@@ -6,18 +6,18 @@
 		<title>LogoTurtle tutorial: draw with LOGO turtle graphics</title>
 		<meta
 			name="description"
-			content="Learn LOGO turtle graphics with the free LogoTurtle Chrome extension. Draw a square, a flower, a spiral and a fractal star, one short program at a time."
+			content="Draw a square, a flower and a fractal star in Chrome, or run LOGO in Node.js with the logoturtle npm package and save a drawing as SVG."
 		/>
 		<meta
 			name="keywords"
-			content="LOGO tutorial, LOGO programming language, turtle graphics, LOGO interpreter, Chrome extension, learn programming, procedures, recursion, fractal star"
+			content="LOGO tutorial, LOGO programming language, turtle graphics, LOGO interpreter, Chrome extension, Node.js, npm, SVG, learn programming, procedures, recursion, fractal star"
 		/>
 		<link rel="canonical" href="https://doctorlai.github.io/LogoTurtle/" />
 		<meta property="og:type" content="website" />
 		<meta property="og:title" content="LogoTurtle tutorial: draw with LOGO turtle graphics" />
 		<meta
 			property="og:description"
-			content="Learn LOGO turtle graphics with the free LogoTurtle Chrome extension. Draw a square, a flower, a spiral and a fractal star, one short program at a time."
+			content="Draw a square, a flower and a fractal star in Chrome, or run LOGO in Node.js with the logoturtle npm package and save a drawing as SVG."
 		/>
 		<meta property="og:url" content="https://doctorlai.github.io/LogoTurtle/" />
 		<meta property="og:image" content="https://doctorlai.github.io/LogoTurtle/images/colours.png" />
@@ -118,6 +118,8 @@
 					>Install LogoTurtle</a
 				>
 				·
+				<a href="#npm">Node.js and SVG tutorial</a>
+				·
 				<a href="https://github.com/DoctorLai/LogoTurtle">Source code</a>
 				·
 				<a href="https://github.com/DoctorLai/LogoTurtle#supported-commands">Command reference</a>
@@ -134,7 +136,7 @@
 				The turtle starts in the middle of the canvas, facing up. Type this program in the box on
 				the right and press Ctrl+Enter:
 			</p>
-			<pre><code>fd 100 rt 90 fd 50</code></pre>
+			<pre><code class="language-logo">fd 100 rt 90 fd 50</code></pre>
 			<img
 				src="images/popup.png"
 				width="800"
@@ -155,7 +157,7 @@
 
 			<h2>2. Repeat commands</h2>
 			<div class="example">
-				<pre><code>cs
+				<pre><code class="language-logo">cs
 repeat 4 [fd 200 rt 90]</code></pre>
 				<img
 					class="drawing"
@@ -174,7 +176,7 @@ repeat 4 [fd 200 rt 90]</code></pre>
 
 			<h2>3. Write a procedure</h2>
 			<div class="example">
-				<pre><code>cs
+				<pre><code class="language-logo">cs
 to box :size
   repeat 4 [fd :size rt 90]
 end
@@ -202,7 +204,7 @@ repeat 12 [box 120 rt 30]</code></pre>
 
 			<h2>4. Use a variable</h2>
 			<div class="example">
-				<pre><code>cs
+				<pre><code class="language-logo">cs
 repeat 90 [fd :repcount*3 rt 91]</code></pre>
 				<img
 					class="drawing"
@@ -226,7 +228,7 @@ repeat 90 [fd :repcount*3 rt 91]</code></pre>
 
 			<h2>5. Add colour</h2>
 			<div class="example">
-				<pre><code>cs width 3
+				<pre><code class="language-logo">cs width 3
 repeat 60 [
   setpc :repcount%4+1
   fd :repcount*5 rt 90
@@ -253,7 +255,7 @@ repeat 60 [
 
 			<h2>6. Call a procedure from itself</h2>
 			<div class="example">
-				<pre><code>cs ht
+				<pre><code class="language-logo">cs ht
 to star :size :small
   if :size&lt;:small [stop]
   repeat 5 [
@@ -280,14 +282,122 @@ star 160 10</code></pre>
 			</p>
 			<p><code>ht</code> hides the turtle, and <code>st</code> shows it again.</p>
 
-			<h2>Save your drawing</h2>
+			<h2>Save a PNG in Chrome</h2>
 			<p>
 				Click [↓] below the box to open the drawing as a PNG in a new tab. LogoTurtle saves your
 				program each time you run it, so it is there when you next open the popup.
 			</p>
 
+			<h2 id="npm">Run LOGO in Node.js</h2>
+			<p>
+				You can run these examples without Chrome, jQuery or a canvas. Install
+				<a href="https://nodejs.org/">Node.js</a> 20 or later, then open a terminal and create
+				a project for the <a href="https://www.npmjs.com/package/logoturtle">logoturtle npm package</a>:
+			</p>
+			<pre><code class="language-bash">mkdir logoturtle-demo
+cd logoturtle-demo
+npm init -y
+npm install logoturtle</code></pre>
+
+			<h3>Evaluate an expression</h3>
+			<p>
+				For a single calculation, pass the expression to <code>safeEval</code>.
+				Here <code>node -p</code> prints the result, <code>5</code>:
+			</p>
+			<pre><code class="language-bash">node -p "require('logoturtle').safeEval('sqrt(3**2 + 4**2)')"</code></pre>
+
+			<h3>Print the first five squares</h3>
+			<p>
+				For a LOGO program, give <code>LogoParser</code> a turtle. The parser reads its
+				position and heading when evaluating expressions. This turtle never moves, so all
+				three values stay at zero. Save the following as <code>squares.cjs</code>:
+			</p>
+			<pre><code class="language-js" id="squares">const { LogoParser } = require("logoturtle");
+
+const turtle = {
+  getX: () =&gt; 0,
+  getY: () =&gt; 0,
+  getAngle: () =&gt; 0,
+};
+const parser = new LogoParser(turtle);
+const program = "repeat 5 [print :repcount*:repcount]";
+if (!parser.run(program, 0, program.length)) {
+  throw new Error(parser.getErr());
+}</code></pre>
+			<pre><code class="language-bash">node squares.cjs</code></pre>
+			<p>
+				The range from <code>0</code> to <code>program.length</code> tells the parser to run
+				the whole program. <code>:repcount</code> counts from 1 to 5, so the terminal shows
+				<code>1</code>, <code>4</code>, <code>9</code>, <code>16</code> and <code>25</code>
+				on separate lines.
+			</p>
+			<p>
+				Now replace the <code>const program</code> line with this one and run the file again.
+				<code>make</code> sets the multiplier to 3, so you get 3, 6, 9 and 12:
+			</p>
+			<pre><code class="language-js">const program = 'make "step 3 repeat 4 [print :step*:repcount]';</code></pre>
+
+			<h3 id="svg">Draw a star and save it as SVG</h3>
+			<p>
+				<a href="draw-star.cjs" download>Download draw-star.cjs</a> to the same folder as
+				<code>squares.cjs</code>. Run it there, then open <code>star.svg</code> in a browser.
+				The script writes the file in your current directory and replaces it on each run.
+			</p>
+			<pre><code class="language-bash">node draw-star.cjs</code></pre>
+			<div class="example">
+				<pre><code class="language-logo">rt 162
+repeat 5 [fd 160 rt 144]</code></pre>
+				<img
+					class="drawing"
+					src="images/star.svg"
+					width="400"
+					height="370"
+					alt="A five-pointed star drawn with five straight blue lines"
+					loading="lazy"
+				/>
+			</div>
+			<p>
+				The script starts the turtle at <code>(100, 15)</code>, the top point of the star.
+				The first turn aims it down and to the right. <code>LogoParser</code> runs the loop
+				and calls two methods on the turtle: <code>rt</code> changes the heading in degrees,
+				and <code>fd</code> moves forward and adds the new coordinates to <code>points</code>.
+			</p>
+			<p>
+				This part of <code>draw-star.cjs</code> turns the recorded <code>points</code> into
+				an SVG polyline. Node's <code>writeFileSync</code> saves it to disk:
+			</p>
+			<pre><code class="language-js">const { writeFileSync } = require("node:fs");
+const svg = `&lt;svg xmlns="http://www.w3.org/2000/svg"
+     width="400" height="370" viewBox="0 0 200 185"&gt;
+  &lt;title&gt;Five-pointed star drawn with LogoTurtle&lt;/title&gt;
+  &lt;polyline points="${points.join(" ")}" fill="none" stroke="#0072B2"
+            stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/&gt;
+&lt;/svg&gt;
+`;
+writeFileSync("star.svg", svg);</code></pre>
+			<p>
+				To draw a pentagon, replace the text inside the quotes on the <code>const program</code> line.
+				A turn of 72 degrees visits the next corner instead of skipping one:
+			</p>
+			<pre><code class="language-logo">rt 126 repeat 5 [fd 100 rt 72]</code></pre>
+			<p>
+				Change the SVG <code>&lt;title&gt;</code> to describe the pentagon. To keep both drawings,
+				replace <code>star.svg</code> with <code>pentagon.svg</code> in the last two lines.
+			</p>
+			<p>
+				This turtle implements only forward moves and right turns. To use other drawing
+				commands, add their methods to the turtle. For example, <code>lt(degrees)</code>
+				can call <code>this.rt(-degrees)</code>.
+			</p>
+
 			<h2>Where next</h2>
 			<ul>
+				<li>
+					To inspect a LOGO program without running it, try the
+					<a href="https://github.com/DoctorLai/LogoTurtle#read-a-command-without-running-it"
+						>tokenizer example</a
+					>.
+				</li>
 				<li>
 					The Help tab has more examples, and the
 					<a href="https://github.com/DoctorLai/LogoTurtle#supported-commands">command reference</a>

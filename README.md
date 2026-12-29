@@ -144,11 +144,10 @@ helpers such as `parseInt`, `parseFloat`, `abs`, `sqrt`, `sin`, `cos`, `floor`,
 
 ## Use as a module
 
-```js
-const { LogoParser, LogoCanvas, safeEval } = require("logoturtle");
-
-safeEval("2 ** 10"); // => 1024
-```
+After `npm install logoturtle`, you can run LOGO in Node.js without Chrome or
+jQuery. Use a `.cjs` file for the `require` examples below. The
+[Node.js tutorial](https://doctorlai.github.io/LogoTurtle/#npm) walks through
+the setup and shows the drawings.
 
 | Export                        | Description                                                                |
 | ----------------------------- | -------------------------------------------------------------------------- |
@@ -157,8 +156,77 @@ safeEval("2 ** 10"); // => 1024
 | `safeEval`                    | The sandboxed expression evaluator                                         |
 | `getNextWord`, `isNumeric`, … | Tokenizer / validator helpers                                              |
 
-> The npm release `1.3.1` does not expose `cumulativeOffset` to `LogoCanvas`.
-> For canvas drawing, use the extension or install from this repository.
+### Evaluate an expression
+
+Use `safeEval` for a single expression, without starting the interpreter:
+
+```js
+const { safeEval } = require("logoturtle");
+
+console.log(safeEval("2 ** 10")); // 1024
+console.log(safeEval("sqrt(3**2 + 4**2)")); // 5
+```
+
+### Run a LOGO program
+
+Save this as `squares.cjs` and run `node squares.cjs`. `LogoParser` reads the
+turtle's position and heading when it evaluates expressions. For a program
+that only prints numbers, the turtle can stay at the origin.
+
+```js
+const { LogoParser } = require("logoturtle");
+
+const turtle = {
+  getX: () => 0,
+  getY: () => 0,
+  getAngle: () => 0,
+};
+const parser = new LogoParser(turtle);
+const program = "repeat 5 [print :repcount*:repcount]";
+if (!parser.run(program, 0, program.length)) {
+  throw new Error(parser.getErr());
+}
+```
+
+`run` takes the source text, start index and exclusive end index. `:repcount`
+starts at 1, so `print` writes `1`, `4`, `9`, `16` and `25` on separate lines.
+
+### Read a command without running it
+
+`getNextWord` returns the token and the index to pass to the next call:
+
+```js
+const { getNextWord, isNumeric } = require("logoturtle");
+
+const source = "fd 100";
+const command = getNextWord(source, 0, source.length);
+const distance = getNextWord(source, command.next, source.length);
+console.log(command.word, distance.word, isNumeric(distance.word)); // fd 100 true
+```
+
+### Save a drawing as SVG
+
+Download [draw-star.cjs](https://doctorlai.github.io/LogoTurtle/draw-star.cjs)
+into the folder where you installed `logoturtle`, then run:
+
+```bash
+node draw-star.cjs
+```
+
+Open `star.svg` in a browser to see the
+[five-pointed star](https://doctorlai.github.io/LogoTurtle/images/star.svg).
+The [example source](https://github.com/DoctorLai/LogoTurtle/blob/main/docs/draw-star.cjs)
+runs this LOGO program:
+
+```logo
+rt 162 repeat 5 [fd 160 rt 144]
+```
+
+`LogoParser` handles `repeat` and calls the turtle's `rt` and `fd` methods.
+The example records each line's endpoint, joins the points into an SVG
+`<polyline>` and calls `writeFileSync("star.svg", svg)` from `node:fs`.
+The [SVG tutorial](https://doctorlai.github.io/LogoTurtle/#svg) shows how to
+change the drawing. SVG output comes from the example, not from `LogoCanvas`.
 
 ## Development
 

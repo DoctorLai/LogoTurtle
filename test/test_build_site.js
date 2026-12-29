@@ -1,5 +1,6 @@
 "use strict";
 
+const { execFileSync } = require("child_process");
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
@@ -50,11 +51,32 @@ describe("tutorial site", function () {
 		}
 	});
 
-	it("shows programs that run without errors", function () {
-		for (const { textContent } of document.querySelectorAll("pre")) {
+	it("shows LOGO programs that run without errors", function () {
+		const programs = document.querySelectorAll("pre code.language-logo");
+		expect(programs).not.to.be.empty;
+		for (const { textContent } of programs) {
 			const { ok, parser } = runProgram(textContent);
 			expect(parser.getErr(), textContent).to.equal("");
 			expect(ok, textContent).to.equal(true);
 		}
+	});
+
+	it("runs the Node.js tutorial and reproduces the SVG preview", function () {
+		// Let the examples require("logoturtle") using only the files shipped on npm.
+		const { name, files } = require("../package.json");
+		for (const file of ["package.json", ...files]) {
+			fs.cpSync(path.join(__dirname, "..", file), path.join(outDir, "node_modules", name, file));
+		}
+
+		const options = { cwd: outDir, encoding: "utf8" };
+		const squares = document.getElementById("squares").textContent;
+		const output = execFileSync(process.execPath, ["-e", squares], options);
+		expect(output.trim().split(/\r?\n/)).to.deep.equal(["1", "4", "9", "16", "25"]);
+
+		const script = document.querySelector('a[download][href$=".cjs"]').getAttribute("href");
+		execFileSync(process.execPath, [script], options);
+		expect(fs.readFileSync(path.join(outDir, "star.svg"), "utf8")).to.equal(
+			fs.readFileSync(path.join(outDir, "images", "star.svg"), "utf8")
+		);
 	});
 });
