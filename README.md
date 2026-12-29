@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/DoctorLai/LogoTurtle/actions/workflows/ci.yml/badge.svg)](https://github.com/DoctorLai/LogoTurtle/actions/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
+[![npm version](https://img.shields.io/npm/v/logoturtle.svg)](https://www.npmjs.com/package/logoturtle)
 [![Manifest V3](https://img.shields.io/badge/manifest-v3-blue.svg)](manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/dcoeaobaokbccdcnadncifmconllpihp.svg?label=web%20store)](https://chrome.google.com/webstore/detail/logo-turtle/dcoeaobaokbccdcnadncifmconllpihp)
 [![Users](https://img.shields.io/chrome-web-store/users/dcoeaobaokbccdcnadncifmconllpihp.svg)](https://chrome.google.com/webstore/detail/logo-turtle/dcoeaobaokbccdcnadncifmconllpihp)
@@ -71,11 +72,14 @@ Install directly from the
 2. Open `chrome://extensions` and enable **Developer mode**.
 3. Click **Load unpacked** and select the project folder.
 
-### Other browsers
+### npm (Node.js 20+)
 
-The extension also works on Firefox and other Chromium-based browsers (lightly
-tested) via
-[Chrome Store Foxified](https://addons.mozilla.org/firefox/addon/chrome-store-foxified/).
+To [use the interpreter as a module](#use-as-a-module), install
+[logoturtle](https://www.npmjs.com/package/logoturtle) from npm:
+
+```bash
+npm install logoturtle
+```
 
 ## The LOGO language
 
@@ -140,14 +144,6 @@ helpers such as `parseInt`, `parseFloat`, `abs`, `sqrt`, `sin`, `cos`, `floor`,
 
 ## Use as a module
 
-The package entry (`index.js`) exports the interpreter so it can be used outside
-the extension. Install it from GitHub, because the release on npm is older and
-does not have these exports:
-
-```bash
-npm install DoctorLai/LogoTurtle
-```
-
 ```js
 const { LogoParser, LogoCanvas, safeEval } = require("logoturtle");
 
@@ -161,10 +157,12 @@ safeEval("2 ** 10"); // => 1024
 | `safeEval`                    | The sandboxed expression evaluator                                         |
 | `getNextWord`, `isNumeric`, … | Tokenizer / validator helpers                                              |
 
-A pre-bundled build is produced by `npm run bundle` (output:
-`dist/dist.min.js`).
+> The npm release `1.3.1` does not expose `cumulativeOffset` to `LogoCanvas`.
+> For canvas drawing, use the extension or install from this repository.
 
 ## Development
+
+Use the latest Node.js 22.x or 24.x release for the development tools.
 
 ```bash
 npm install        # install dependencies
@@ -174,6 +172,7 @@ npm run lint       # lint with ESLint
 npm run format     # format with Prettier
 npm run badges     # regenerate the dynamic JavaScript badge endpoint
 npm run check      # lint + format check + coverage + generated badge check
+npm run bundle     # bundle the parser into dist/dist.min.js
 npm run build      # package dist/logoturtle-v<version>.zip for the Web Store
 npm run build:site # build the tutorial site in dist/site
 ```

@@ -2,12 +2,8 @@
 
 // LogoCanvas needs a browser, so give it just enough of one for these tests.
 
-const fs = require("fs");
-const path = require("path");
-const vm = require("vm");
 const { expect } = require("chai");
-
-const source = fs.readFileSync(path.join(__dirname, "..", "js", "logocanvas.js"), "utf8");
+const { LogoCanvas } = require("../index.js");
 
 function createLogoCanvas() {
 	const size = { width: 500, height: 480 };
@@ -16,7 +12,7 @@ function createLogoCanvas() {
 		getImageData: () => "drawing",
 		putImageData: (...args) => (ctx.restored = args),
 	};
-	const canvas = { getContext: () => ctx };
+	const canvas = { offsetTop: 3, getContext: () => ctx };
 	for (const side of ["width", "height"]) {
 		Object.defineProperty(canvas, side, {
 			get: () => size[side],
@@ -28,10 +24,14 @@ function createLogoCanvas() {
 			},
 		});
 	}
-	const $ = () => ({ width: () => 0, height: () => 0 });
-	const sandbox = { $, cumulativeOffset: () => ({ left: 0, top: 3 }) };
-	vm.runInNewContext(source + "\nglobalThis.LogoCanvas = LogoCanvas;", sandbox);
-	return { logo: new sandbox.LogoCanvas(canvas, turtle), canvas, ctx, turtle };
+	const previous = globalThis.$;
+	globalThis.$ = () => ({ width: () => 0, height: () => 0 });
+	try {
+		return { logo: new LogoCanvas(canvas, turtle), canvas, ctx, turtle };
+	} finally {
+		if (previous === undefined) delete globalThis.$;
+		else globalThis.$ = previous;
+	}
 }
 
 describe("LogoCanvas - drawing", function () {
