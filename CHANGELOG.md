@@ -3,6 +3,20 @@
 All notable changes to this project are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
+## [1.3.2]
+
+This release fixes `LogoCanvas` in the npm package and adds Node.js examples.
+
+### Added
+
+- The README and [tutorial](https://doctorlai.github.io/LogoTurtle/#npm) show
+  how to run LOGO in Node.js and save a drawing as SVG without a browser.
+
+### Fixed
+
+- The npm package now exports `cumulativeOffset`, which `LogoCanvas` needs to
+  position the turtle. The Chrome extension already loaded this helper.
+
 ## [1.3.1]
 
 This release fixes `FOR`, `GOTO` and `DOT`, and makes the download smaller.

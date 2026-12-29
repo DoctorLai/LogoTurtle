@@ -76,8 +76,11 @@ All languages must expose the same set of keys as `lang/en-us.js`.
 ## Editing the tutorial
 
 The [tutorial](https://doctorlai.github.io/LogoTurtle/) is `docs/index.html`. CI
-deploys it on each push to `main`. Its drawings in `docs/images/` are PNGs of the
-extension's canvas, so replace the matching image when you change an example.
+deploys it on each push to `main`. Mark LOGO programs with `class="language-logo"`
+on the `code` element so the site tests run them. Replace the matching PNG in
+`docs/images/` when you change a Chrome example. For the Node.js drawing, run
+`docs/draw-star.cjs` in a project with `logoturtle` installed and copy the
+resulting `star.svg` to `docs/images/`.
 
 To turn Google AdSense on or off, or to change its client ID, edit `adsense` in
 `docs/site.json`. Keep analytics and ads out of the extension:

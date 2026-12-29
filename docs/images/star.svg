@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="400" height="370" viewBox="0 0 200 185">
+  <title>Five-pointed star drawn with LogoTurtle</title>
+  <polyline points="100,15 149.44,167.17 20.00,73.12 180.00,73.12 50.56,167.17 100.00,15.00" fill="none" stroke="#0072B2"
+            stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
